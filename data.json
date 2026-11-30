@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "types": ["grass", "poison"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0001-bulbasaur.avif",
+      "webp": "images/webp/0001-bulbasaur.webp",
+      "png": "images/png/0001-bulbasaur.png"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ivysaur",
+    "types": ["grass", "poison"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0002-ivysaur.avif",
+      "webp": "images/webp/0002-ivysaur.webp",
+      "png": "images/png/0002-ivysaur.png"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Venusaur",
+    "types": ["grass", "poison"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0003-venusaur.avif",
+      "webp": "images/webp/0003-venusaur.webp",
+      "png": "images/png/0003-venusaur.png"
+    }
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "types": ["fire"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0004-charmander.avif",
+      "webp": "images/webp/0004-charmander.webp",
+      "png": "images/png/0004-charmander.png"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Charmeleon",
+    "types": ["fire"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0005-charmeleon.avif",
+      "webp": "images/webp/0005-charmeleon.webp",
+      "png": "images/png/0005-charmeleon.png"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Charizard",
+    "types": ["fire", "flying"],
+    "generation": 1,
+    "image": {
+      "avif": "images/avif/0006-charizard.avif",
+      "webp": "images/webp/0006-charizard.webp",
+      "png": "images/png/0006-charizard.png"
+    }
+  }
+]
