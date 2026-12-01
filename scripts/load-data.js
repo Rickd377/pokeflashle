@@ -17,7 +17,7 @@ function createCard(pokemon) {
       <picture>
         <source srcset="${pokemon.image.avif}" type="image/avif">
         <source srcset="${pokemon.image.webp}" type="image/webp">
-        <img src="${pokemon.image.png}" alt="" loading="lazy">
+        <img src="${pokemon.image.png}" alt="" width="475" height="475" loading="lazy">
       </picture>
       <p class="index">#${index}</p>
       <h2>${pokemon.name}</h2>
