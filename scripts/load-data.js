@@ -1,4 +1,16 @@
-const container = document.querySelector("#cards");
+const container = document.querySelector("#pokedex");
+
+const generationNames = {
+  1: "Kanto",
+  2: "Johto",
+  3: "Hoenn",
+  4: "Sinnoh",
+  5: "Unova",
+  6: "Kalos",
+  7: "Alola",
+  8: "Galar",
+  9: "Paldea"
+};
 
 async function loadPokemon() {
   const response = await fetch("data.json");
@@ -13,7 +25,7 @@ function createCard(pokemon) {
   const index = String(pokemon.id).padStart(4, "0");
 
   return `
-    <article class="card ${pokemon.types[0]}">
+    <article class="card ${pokemon.types[0]} ${pokemon.types[1] || ''}">
       <picture>
         <source srcset="${pokemon.image.avif}" type="image/avif">
         <source srcset="${pokemon.image.webp}" type="image/webp">
@@ -29,7 +41,27 @@ function createCard(pokemon) {
 async function init() {
   try {
     const pokemon = await loadPokemon();
-    container.innerHTML = pokemon.map(createCard).join("");
+    const generations = {};
+
+    pokemon.forEach((p) => {
+      if (!generations[p.generation]) {
+        generations[p.generation] = [];
+      }
+
+      generations[p.generation].push(p);
+    });
+
+    container.innerHTML = Object.entries(generations)
+      .map(([generation, pokemon]) => `
+        <section class="generation">
+          <h1>Generation ${generation} - ${generationNames[generation]}</h1>
+          <div class="cards">
+            ${pokemon.map(createCard).join("")}
+          </div>
+        </section>
+      `)
+      .join("");
+
   } catch (error) {
     container.innerHTML = "<p>Could not load the Pokémon.</p>";
     console.error(error);
