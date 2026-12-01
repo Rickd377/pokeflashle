@@ -1,5 +1,7 @@
 const container = document.querySelector("#pokedex");
 
+let typeData = [];
+
 const generationNames = {
   1: "Kanto",
   2: "Johto",
@@ -12,15 +14,35 @@ const generationNames = {
   9: "Paldea"
 };
 
-async function loadPokemon() {
-  const response = await fetch("data.json");
-  return await response.json();
+async function loadData() {
+  const [pokemonResponse, typesResponse] = await Promise.all([
+    fetch("../json/data.json"),
+    fetch("../json/types.json")
+  ]);
+
+  const pokemon = await pokemonResponse.json();
+  typeData = await typesResponse.json();
+
+  return pokemon;
+}
+
+function createTypeBadge(type) {
+  const typeInfo = typeData.find((t) => t.name === type);
+
+  return `
+    <span class="type ${type}">
+      <picture>
+        <source srcset="${typeInfo.image.avif}" type="image/avif">
+        <source srcset="${typeInfo.image.webp}" type="image/webp">
+        <img src="${typeInfo.image.png}" alt="" width="20" height="20">
+      </picture>
+      ${type}
+    </span>
+  `;
 }
 
 function createCard(pokemon) {
-  const typeBadges = pokemon.types
-    .map((type) => `<span class="type ${type}">${type}</span>`)
-    .join("");
+  const typeBadges = pokemon.types.map(createTypeBadge).join("");
 
   const index = String(pokemon.id).padStart(4, "0");
 
@@ -40,7 +62,7 @@ function createCard(pokemon) {
 
 async function init() {
   try {
-    const pokemon = await loadPokemon();
+    const pokemon = await loadData();
     const generations = {};
 
     pokemon.forEach((p) => {

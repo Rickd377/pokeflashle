@@ -1,0 +1,146 @@
+[
+  {
+    "name": "bug",
+    "image": {
+      "avif": "images/types/avif/bug.avif",
+      "webp": "images/types/webp/bug.webp",
+      "png": "images/types/png/bug.png"
+    }
+  },
+  {
+    "name": "dark",
+    "image": {
+      "avif": "images/types/avif/dark.avif",
+      "webp": "images/types/webp/dark.webp",
+      "png": "images/types/png/dark.png"
+    }
+  },
+  {
+    "name": "dragon",
+    "image": {
+      "avif": "images/types/avif/dragon.avif",
+      "webp": "images/types/webp/dragon.webp",
+      "png": "images/types/png/dragon.png"
+    }
+  },
+  {
+    "name": "electric",
+    "image": {
+      "avif": "images/types/avif/electric.avif",
+      "webp": "images/types/webp/electric.webp",
+      "png": "images/types/png/electric.png"
+    }
+  },
+  {
+    "name": "fairy",
+    "image": {
+      "avif": "images/types/avif/fairy.avif",
+      "webp": "images/types/webp/fairy.webp",
+      "png": "images/types/png/fairy.png"
+    }
+  },
+  {
+    "name": "fighting",
+    "image": {
+      "avif": "images/types/avif/fighting.avif",
+      "webp": "images/types/webp/fighting.webp",
+      "png": "images/types/png/fighting.png"
+    }
+  },
+  {
+    "name": "fire",
+    "image": {
+      "avif": "images/types/avif/fire.avif",
+      "webp": "images/types/webp/fire.webp",
+      "png": "images/types/png/fire.png"
+    }
+  },
+  {
+    "name": "flying",
+    "image": {
+      "avif": "images/types/avif/flying.avif",
+      "webp": "images/types/webp/flying.webp",
+      "png": "images/types/png/flying.png"
+    }
+  },
+  {
+    "name": "ghost",
+    "image": {
+      "avif": "images/types/avif/ghost.avif",
+      "webp": "images/types/webp/ghost.webp",
+      "png": "images/types/png/ghost.png"
+    }
+  },
+  {
+    "name": "grass",
+    "image": {
+      "avif": "images/types/avif/grass.avif",
+      "webp": "images/types/webp/grass.webp",
+      "png": "images/types/png/grass.png"
+    }
+  },
+  {
+    "name": "ground",
+    "image": {
+      "avif": "images/types/avif/ground.avif",
+      "webp": "images/types/webp/ground.webp",
+      "png": "images/types/png/ground.png"
+    }
+  },
+  {
+    "name": "ice",
+    "image": {
+      "avif": "images/types/avif/ice.avif",
+      "webp": "images/types/webp/ice.webp",
+      "png": "images/types/png/ice.png"
+    }
+  },
+  {
+    "name": "normal",
+    "image": {
+      "avif": "images/types/avif/normal.avif",
+      "webp": "images/types/webp/normal.webp",
+      "png": "images/types/png/normal.png"
+    }
+  },
+  {
+    "name": "poison",
+    "image": {
+      "avif": "images/types/avif/poison.avif",
+      "webp": "images/types/webp/poison.webp",
+      "png": "images/types/png/poison.png"
+    }
+  },
+  {
+    "name": "psychic",
+    "image": {
+      "avif": "images/types/avif/psychic.avif",
+      "webp": "images/types/webp/psychic.webp",
+      "png": "images/types/png/psychic.png"
+    }
+  },
+  {
+    "name": "rock",
+    "image": {
+      "avif": "images/types/avif/rock.avif",
+      "webp": "images/types/webp/rock.webp",
+      "png": "images/types/png/rock.png"
+    }
+  },
+  {
+    "name": "steel",
+    "image": {
+      "avif": "images/types/avif/steel.avif",
+      "webp": "images/types/webp/steel.webp",
+      "png": "images/types/png/steel.png"
+    }
+  },
+  {
+    "name": "water",
+    "image": {
+      "avif": "images/types/avif/water.avif",
+      "webp": "images/types/webp/water.webp",
+      "png": "images/types/png/water.png"
+    }
+  }
+]
