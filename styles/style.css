@@ -37,14 +37,15 @@ body {
       }
 
       .image {
-        --col1: var(--white);
-        --col2: var(--white);
+        --col1: var(--normal);
+        --col2: var(--normal-shade);
         flex: 1;
         position: relative;
         display: flex;
         justify-content: center;
         align-items: flex-end;
         width: 100%;
+        overflow: hidden;
         border-top-left-radius: var(--outer-radius);
         border-top-right-radius: var(--outer-radius);
         border: 1.5px solid var(--white);

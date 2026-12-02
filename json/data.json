@@ -10404,7 +10404,9 @@
   {
     "id": 772,
     "name": "Type: Null",
-    "types": [],
+    "types": [
+      "normal"
+    ],
     "generation": 7,
     "image": {
       "avif": "../images/avif/772.avif",
