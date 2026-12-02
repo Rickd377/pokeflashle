@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100svh;
+  color: var(--text);
+  background: var(--background);
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.pokedex {
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 24px;
+
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      border-radius: var(--outer-radius);
+      box-shadow: 0 6px 16px -5px var(--box-shadow);
+
+      .index {
+        position: absolute;
+        z-index: 1;
+        top: var(--card-padding);
+        left: var(--card-padding);
+        background: rgb(255 255 255 / .65);
+        padding: .5rem 1rem;
+        border-radius: .5rem;
+        font-weight: 500;
+      }
+
+      .image {
+        --col1: var(--white);
+        --col2: var(--white);
+        flex: 1;
+        position: relative;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        width: 100%;
+        border-top-left-radius: var(--outer-radius);
+        border-top-right-radius: var(--outer-radius);
+        border: 1.5px solid var(--white);
+        background: 
+          linear-gradient(to bottom right, var(--col1), var(--col2));
+
+        &.bug {
+          --col1: var(--bug);
+          --col2: var(--bug-shade);
+        }
+
+        &.dark {
+          --col1: var(--dark);
+          --col2: var(--dark-shade);
+        }
+        
+        &.dragon {
+          --col1: var(--dragon);
+          --col2: var(--dragon-shade);
+        }
+
+        &.electric {
+          --col1: var(--electric);
+          --col2: var(--electric-shade);
+        }
+
+        &.fairy {
+          --col1: var(--fairy);
+          --col2: var(--fairy-shade);
+        }
+
+        &.fighting {
+          --col1: var(--fighting);
+          --col2: var(--fighting-shade);
+        }
+
+        &.fire {
+          --col1: var(--fire);
+          --col2: var(--fire-shade);
+        }
+
+        &.flying {
+          --col1: var(--flying);
+          --col2: var(--flying-shade);
+        }
+
+        &.ghost {
+          --col1: var(--ghost);
+          --col2: var(--ghost-shade);
+        }
+
+        &.grass {
+          --col1: var(--grass);
+          --col2: var(--grass-shade);
+        }
+
+        &.ground {
+          --col1: var(--ground);
+          --col2: var(--ground-shade);
+        }
+
+        &.ice {
+          --col1: var(--ice);
+          --col2: var(--ice-shade);
+        }
+
+        &.normal {
+          --col1: var(--normal);
+          --col2: var(--normal-shade);
+        }
+
+        &.poison {
+          --col1: var(--poison);
+          --col2: var(--poison-shade);
+        }
+
+        &.psychic {
+          --col1: var(--psychic);
+          --col2: var(--psychic-shade);
+        }
+
+        &.rock {
+          --col1: var(--rock);
+          --col2: var(--rock-shade);
+        }
+
+        &.steel {
+          --col1: var(--steel);
+          --col2: var(--steel-shade);
+        }
+
+        &.water {
+          --col1: var(--water);
+          --col2: var(--water-shade);
+        }
+
+        svg {
+          position: absolute;
+          left: 45%;
+          bottom: 30px;
+          scale: 1.4;
+          opacity: .15;
+
+          path {
+            stroke: var(--white);
+          }
+        }
+      
+        img.pokemon {
+          position: relative;
+          z-index: 2;
+          margin-top: 3rem;
+        }
+      }
+
+      header {
+        width: 100%;
+        background: var(--white);
+        border-bottom-left-radius: var(--outer-radius);
+        border-bottom-right-radius: var(--outer-radius);
+        padding: var(--card-padding);
+
+        .wrapper {
+
+          .types {
+            display: flex;
+            gap: .5rem;
+          }
+        }
+      }
+    }
+  }
+}
