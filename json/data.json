@@ -6508,7 +6508,21 @@
       "avif": "../images/avif/483.avif",
       "webp": "../images/webp/483.webp",
       "png": "../images/png/483.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Origin Forme Dialga",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/483_f2.avif",
+          "webp": "../images/webp/483_f2.webp",
+          "png": "../images/png/483_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 484,
