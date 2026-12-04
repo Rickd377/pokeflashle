@@ -4,43 +4,77 @@
   --background: light-dark(hsl(200, 23%, 97%), hsl(200, 23%, 3%));
   --box-shadow: rgb(40 62 75 / .2);
 
-  /* types */
   --bug: hsl(76, 61%, 48%);
   --bug-shade: hsl(from var(--bug) h s calc(l + 20));
+  --bug-text: hsl(from var(--bug) h s calc(l - 30));
+
   --dark: hsl(254, 8%, 40%);
   --dark-shade: hsl(from var(--dark) h s calc(l + 20));
+  --dark-text: hsl(from var(--dark) h s calc(l - 20));
+
   --dragon: hsl(207, 95%, 39%);
   --dragon-shade: hsl(from var(--dragon) h s calc(l + 20));
+  --dragon-text: hsl(from var(--dragon) h s calc(l - 25));
+
   --electric: hsl(49, 90%, 60%);
   --electric-shade: hsl(from var(--electric) h s calc(l + 12));
+  --electric-text: hsl(from var(--electric) h s calc(l - 40));
+
   --fairy: hsl(311, 75%, 78%);
   --fairy-shade: hsl(from var(--fairy) h s calc(l + 12));
+  --fairy-text: hsl(from var(--fairy) h s calc(l - 55));
+
   --fighting: hsl(355, 75%, 58%);
   --fighting-shade: hsl(from var(--fighting) h s calc(l + 16));
+  --fighting-text: hsl(from var(--fighting) h s calc(l - 35));
+
   --fire: hsl(26, 100%, 66%);
   --fire-shade: hsl(from var(--fire) h s calc(l + 12));
+  --fire-text: hsl(from var(--fire) h s calc(l - 45));
+
   --flying: hsl(218, 59%, 75%);
   --flying-shade: hsl(from var(--flying) h s calc(l + 10));
+  --flying-text: hsl(from var(--flying) h s calc(l - 50));
+
   --ghost: hsl(237, 45%, 60%);
   --ghost-shade: hsl(from var(--ghost) h s calc(l + 17));
+  --ghost-text: hsl(from var(--ghost) h s calc(l - 35));
+
   --grass: hsl(115, 42%, 54%);
   --grass-shade: hsl(from var(--grass) h s calc(l + 17));
+  --grass-text: hsl(from var(--grass) h s calc(l - 35));
+
   --ground: hsl(19, 65%, 58%);
   --ground-shade: hsl(from var(--ground) h s calc(l + 12));
+  --ground-text: hsl(from var(--ground) h s calc(l - 35));
+
   --ice: hsl(172, 49%, 65%);
   --ice-shade: hsl(from var(--ice) h s calc(l + 17));
+  --ice-text: hsl(from var(--ice) h s calc(l - 45));
+
   --normal: hsl(198, 6%, 60%);
   --normal-shade: hsl(from var(--normal) h s calc(l + 20));
+  --normal-text: hsl(from var(--normal) h s calc(l - 40));
+
   --poison: hsl(289, 54%, 60%);
   --poison-shade: hsl(from var(--poison) h s calc(l + 15));
+  --poison-text: hsl(from var(--poison) h s calc(l - 40));
+
   --psychic: hsl(356, 92%, 70%);
   --psychic-shade: hsl(from var(--psychic) h s calc(l + 15));
+  --psychic-text: hsl(from var(--psychic) h s calc(l - 50));
+
   --rock: hsl(44, 35%, 66%);
   --rock-shade: hsl(from var(--rock) h s calc(l + 15));
+  --rock-text: hsl(from var(--rock) h s calc(l - 45));
+
   --steel: hsl(194, 31%, 47%);
   --steel-shade: hsl(from var(--steel) h s calc(l + 15));
+  --steel-text: hsl(from var(--steel) h s calc(l - 30));
+
   --water: hsl(204, 66%, 63%);
   --water-shade: hsl(from var(--water) h s calc(l + 12));
+  --water-text: hsl(from var(--water) h s calc(l - 40));
 
   --inner-radius: .5rem;
   --card-padding: 1rem;
