@@ -54,10 +54,6 @@ async function loadData() {
   };
 }
 
-function groupByGeneration(pokemon) {
-  return Object.groupBy(pokemon, (p) => p.generation);
-}
-
 function getVariants(pokemon) {
   const defaultVariant = {
     title: pokemon.name,
@@ -164,17 +160,6 @@ function createCard(pokemon, typesByName) {
   `;
 }
 
-function createGeneration(generation, pokemon, typesByName) {
-  return `
-    <section class="generation">
-      <h2>Generation ${generation} - ${GENERATION_NAMES[generation]}</h2>
-      <div class="cards">
-        ${pokemon.map((p) => createCard(p, typesByName)).join("")}
-      </div>
-    </section>
-  `;
-}
-
 function showSlide(slides, activeIndex) {
   slides.forEach((slide, i) => {
     slide.hidden = i !== activeIndex;
@@ -195,11 +180,12 @@ container.addEventListener("click", (event) => {
 async function init() {
   try {
     const { pokemon, typesByName } = await loadData();
-    const generations = groupByGeneration(pokemon);
 
-    container.innerHTML = Object.entries(generations)
-      .map(([generation, list]) => createGeneration(generation, list, typesByName))
-      .join("");
+    container.innerHTML = `
+      <div class="cards">
+        ${pokemon.map((p) => createCard(p, typesByName)).join("")}
+      </div>
+    `;
   } catch (error) {
     container.innerHTML = "<p>Could not load the Pokémon.</p>";
     console.error(error);

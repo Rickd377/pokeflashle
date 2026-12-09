@@ -255,7 +255,21 @@
       "avif": "../images/avif/19.avif",
       "webp": "../images/webp/19.webp",
       "png": "../images/png/19.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Rattata",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/019_f2.avif",
+          "webp": "../images/webp/019_f2.webp",
+          "png": "../images/png/019_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 20,
@@ -268,7 +282,21 @@
       "avif": "../images/avif/20.avif",
       "webp": "../images/webp/20.webp",
       "png": "../images/png/20.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Raticate",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/020_f2.avif",
+          "webp": "../images/webp/020_f2.webp",
+          "png": "../images/png/020_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 21,
@@ -348,7 +376,21 @@
       "avif": "../images/avif/26.avif",
       "webp": "../images/webp/26.webp",
       "png": "../images/png/26.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Raichu",
+        "types": [
+          "electric",
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/026_f2.avif",
+          "webp": "../images/webp/026_f2.webp",
+          "png": "../images/png/026_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 27,
@@ -361,7 +403,21 @@
       "avif": "../images/avif/27.avif",
       "webp": "../images/webp/27.webp",
       "png": "../images/png/27.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Sandshrew",
+        "types": [
+          "ice",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/027_f2.avif",
+          "webp": "../images/webp/027_f2.webp",
+          "png": "../images/png/027_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 28,
@@ -374,7 +430,21 @@
       "avif": "../images/avif/28.avif",
       "webp": "../images/webp/28.webp",
       "png": "../images/png/28.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Sandslash",
+        "types": [
+          "ice",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/028_f2.avif",
+          "webp": "../images/webp/028_f2.webp",
+          "png": "../images/png/028_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 29,
@@ -493,7 +563,20 @@
       "avif": "../images/avif/37.avif",
       "webp": "../images/webp/37.webp",
       "png": "../images/png/37.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Vulpix",
+        "types": [
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/037_f2.avif",
+          "webp": "../images/webp/037_f2.webp",
+          "png": "../images/png/037_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 38,
@@ -506,7 +589,21 @@
       "avif": "../images/avif/38.avif",
       "webp": "../images/webp/38.webp",
       "png": "../images/png/38.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Ninetales",
+        "types": [
+          "ice",
+          "fairy"
+        ],
+        "image": {
+          "avif": "../images/avif/038_f2.avif",
+          "webp": "../images/webp/038_f2.webp",
+          "png": "../images/png/038_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 39,
@@ -673,7 +770,21 @@
       "avif": "../images/avif/50.avif",
       "webp": "../images/webp/50.webp",
       "png": "../images/png/50.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Diglett",
+        "types": [
+          "ground",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/050_f2.avif",
+          "webp": "../images/webp/050_f2.webp",
+          "png": "../images/png/050_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 51,
@@ -686,7 +797,21 @@
       "avif": "../images/avif/51.avif",
       "webp": "../images/webp/51.webp",
       "png": "../images/png/51.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Dugtrio",
+        "types": [
+          "ground",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/051_f2.avif",
+          "webp": "../images/webp/051_f2.webp",
+          "png": "../images/png/051_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 52,
@@ -699,7 +824,31 @@
       "avif": "../images/avif/52.avif",
       "webp": "../images/webp/52.webp",
       "png": "../images/png/52.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Meowth",
+        "types": [
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/052_f2.avif",
+          "webp": "../images/webp/052_f2.webp",
+          "png": "../images/png/052_f2.png"
+        }
+      },
+      {
+        "name": "Galarian Meowth",
+        "types": [
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/052_f3.avif",
+          "webp": "../images/webp/052_f3.webp",
+          "png": "../images/png/052_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 53,
@@ -712,7 +861,20 @@
       "avif": "../images/avif/53.avif",
       "webp": "../images/webp/53.webp",
       "png": "../images/png/53.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Persian",
+        "types": [
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/053_f2.avif",
+          "webp": "../images/webp/053_f2.webp",
+          "png": "../images/png/053_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 54,
@@ -777,7 +939,21 @@
       "avif": "../images/avif/58.avif",
       "webp": "../images/webp/58.webp",
       "png": "../images/png/58.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Growlithe",
+        "types": [
+          "fire",
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/058_f2.avif",
+          "webp": "../images/webp/058_f2.webp",
+          "png": "../images/png/058_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 59,
@@ -790,7 +966,21 @@
       "avif": "../images/avif/59.avif",
       "webp": "../images/webp/59.webp",
       "png": "../images/png/59.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Arcanine",
+        "types": [
+          "fire",
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/059_f2.avif",
+          "webp": "../images/webp/059_f2.webp",
+          "png": "../images/png/059_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 60,
@@ -992,7 +1182,21 @@
       "avif": "../images/avif/74.avif",
       "webp": "../images/webp/74.webp",
       "png": "../images/png/74.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Geodude",
+        "types": [
+          "rock",
+          "electric"
+        ],
+        "image": {
+          "avif": "../images/avif/074_f2.avif",
+          "webp": "../images/webp/074_f2.webp",
+          "png": "../images/png/074_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 75,
@@ -1006,7 +1210,21 @@
       "avif": "../images/avif/75.avif",
       "webp": "../images/webp/75.webp",
       "png": "../images/png/75.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Graveler",
+        "types": [
+          "rock",
+          "electric"
+        ],
+        "image": {
+          "avif": "../images/avif/075_f2.avif",
+          "webp": "../images/webp/075_f2.webp",
+          "png": "../images/png/075_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 76,
@@ -1020,7 +1238,21 @@
       "avif": "../images/avif/76.avif",
       "webp": "../images/webp/76.webp",
       "png": "../images/png/76.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Golem",
+        "types": [
+          "rock",
+          "electric"
+        ],
+        "image": {
+          "avif": "../images/avif/076_f2.avif",
+          "webp": "../images/webp/076_f2.webp",
+          "png": "../images/png/076_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 77,
@@ -1033,7 +1265,20 @@
       "avif": "../images/avif/77.avif",
       "webp": "../images/webp/77.webp",
       "png": "../images/png/77.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Ponyta",
+        "types": [
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/077_f2.avif",
+          "webp": "../images/webp/077_f2.webp",
+          "png": "../images/png/077_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 78,
@@ -1046,7 +1291,21 @@
       "avif": "../images/avif/78.avif",
       "webp": "../images/webp/78.webp",
       "png": "../images/png/78.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Rapidash",
+        "types": [
+          "psychic",
+          "fairy"
+        ],
+        "image": {
+          "avif": "../images/avif/078_f2.avif",
+          "webp": "../images/webp/078_f2.webp",
+          "png": "../images/png/078_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 79,
