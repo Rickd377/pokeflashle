@@ -84,16 +84,24 @@ body {
   background: linear-gradient(to bottom right, var(--col1), var(--col2));
 }
 
-.index {
+.index,
+.generation {
   position: absolute;
   z-index: 1;
   top: var(--card-padding);
-  left: var(--card-padding);
   padding: .5rem 1rem;
   border-radius: .5rem;
   background: var(--glass);
   color: var(--col-text);
   font-weight: 500;
+}
+
+.index {
+  left: var(--card-padding);
+}
+
+.generation {
+  right: var(--card-padding);
 }
 
 .bg-svg {
@@ -131,6 +139,11 @@ body {
     background: var(--glass);
     color: var(--col-text);
     cursor: pointer;
+    transition: background .15s ease;
+
+    &:hover {
+      background: hsl(from var(--glass) h s l / calc(alpha + .15));
+    }
 
     svg {
       width: 20px;

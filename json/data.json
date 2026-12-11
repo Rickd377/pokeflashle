@@ -2596,7 +2596,21 @@
       "avif": "../images/avif/157.avif",
       "webp": "../images/webp/157.webp",
       "png": "../images/png/157.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Typhlosion",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/157_f2.avif",
+          "webp": "../images/webp/157_f2.webp",
+          "png": "../images/png/157_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 158,
@@ -3097,7 +3111,21 @@
       "avif": "../images/avif/194.avif",
       "webp": "../images/webp/194.webp",
       "png": "../images/png/194.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Paldean Wooper",
+        "types": [
+          "poison",
+          "ground"
+        ],
+        "image": {
+          "avif": "../images/avif/194_f2.avif",
+          "webp": "../images/webp/194_f2.webp",
+          "png": "../images/png/194_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 195,
@@ -3165,7 +3193,21 @@
       "avif": "../images/avif/199.avif",
       "webp": "../images/webp/199.webp",
       "png": "../images/png/199.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Slowking",
+        "types": [
+          "poison",
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/199_f2.avif",
+          "webp": "../images/webp/199_f2.webp",
+          "png": "../images/png/199_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 200,
@@ -3326,7 +3368,21 @@
       "avif": "../images/avif/211.avif",
       "webp": "../images/webp/211.webp",
       "png": "../images/png/211.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Qwilfish",
+        "types": [
+          "dark",
+          "poison"
+        ],
+        "image": {
+          "avif": "../images/avif/211_f2.avif",
+          "webp": "../images/webp/211_f2.webp",
+          "png": "../images/png/211_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 212,
@@ -3382,7 +3438,21 @@
       "avif": "../images/avif/215.avif",
       "webp": "../images/webp/215.webp",
       "png": "../images/png/215.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Sneasel",
+        "types": [
+          "fighting",
+          "poison"
+        ],
+        "image": {
+          "avif": "../images/avif/215_f2.avif",
+          "webp": "../images/webp/215_f2.webp",
+          "png": "../images/png/215_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 216,
@@ -3477,7 +3547,20 @@
       "avif": "../images/avif/222.avif",
       "webp": "../images/webp/222.webp",
       "png": "../images/png/222.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Corsola",
+        "types": [
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/222_f2.avif",
+          "webp": "../images/webp/222_f2.webp",
+          "png": "../images/png/222_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 223,

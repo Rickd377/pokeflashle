@@ -108,7 +108,7 @@ function createCarouselControls() {
   `;
 }
 
-function createSlide({ variant, index, hasControls, isHidden, typesByName }) {
+function createSlide({ variant, index, generation, hasControls, isHidden, typesByName }) {
   const typeBadges = variant.types
     .map((type) => createTypeBadge(type, typesByName))
     .join("");
@@ -117,6 +117,7 @@ function createSlide({ variant, index, hasControls, isHidden, typesByName }) {
     <div class="carousel-slide" ${isHidden ? "hidden" : ""}>
       <div class="image ${variant.types[0]}">
         <span class="index">#${index}</span>
+        <span class="generation">${GENERATION_NAMES[generation]}</span>
         ${BACKGROUND_SVG}
         ${createPicture(variant.image, {
           className: "pokemon",
@@ -146,6 +147,7 @@ function createCard(pokemon, typesByName) {
       createSlide({
         variant,
         index,
+        generation: pokemon.generation,
         hasControls,
         isHidden: i !== 0,
         typesByName,

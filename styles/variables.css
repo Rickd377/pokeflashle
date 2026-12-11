@@ -1,13 +1,13 @@
 :root {
-  --white: hsl(0, 0%, 100%);
-  --text: light-dark(hsl(217, 17%, 15%), hsl(218, 44%, 96%));
-  --card-background: light-dark(hsl(200, 23%, 96%), hsl(217, 23%, 15%));
-  --card-border-color: light-dark(hsl(0, 0%, 100%), hsl(215, 18%, 25%));
-  --background: light-dark(hsl(200, 23%, 95%), hsl(220, 23%, 10%));
-  --box-shadow: hsla(202, 30%, 23%, .2);
-  --glass: light-dark(hsla(0, 0%, 100%, .5), hsla(0, 0%, 0%, .3));
+  --white: hsl(0 0% 100%);
+  --text: light-dark(hsl(217 17% 15%), hsl(218 44% 96%));
+  --card-background: light-dark(hsl(200 23% 96%), hsl(217 23% 15%));
+  --card-border-color: light-dark(hsl(0 0% 100%), hsl(215 18% 25%));
+  --background: light-dark(hsl(200 23% 95%), hsl(220 23% 10%));
+  --box-shadow: hsl(202 30% 23% / .2);
+  --glass: light-dark(hsl(0 0% 100% / .5), hsl(0 0% 0% / .3));
 
-  --bug: light-dark(hsl(76, 61%, 48%), hsl(80, 46%, 18%));
+  --bug: light-dark(hsl(76 61% 48%), hsl(80 46% 18%));
   --bug-shade: light-dark(
     hsl(from var(--bug) h s calc(l + 20)),
     hsl(from var(--bug) h s calc(l + 18))
@@ -17,7 +17,7 @@
     hsl(from var(--bug) h s calc(l + 68))
   );
 
-  --dark: light-dark(hsl(254, 8%, 40%), hsl(254, 8%, 16%));
+  --dark: light-dark(hsl(254 8% 40%), hsl(254 8% 16%));
   --dark-shade: light-dark(
     hsl(from var(--dark) h s calc(l + 20)),
     hsl(from var(--dark) h s calc(l + 18))
@@ -27,7 +27,7 @@
     hsl(from var(--dark) h s calc(l + 68))
   );
 
-  --dragon: light-dark(hsl(207, 95%, 39%), hsl(207, 58%, 18%));
+  --dragon: light-dark(hsl(207 95% 39%), hsl(207 58% 18%));
   --dragon-shade: light-dark(
     hsl(from var(--dragon) h s calc(l + 20)),
     hsl(from var(--dragon) h s calc(l + 18))
@@ -37,7 +37,7 @@
     hsl(from var(--dragon) h s calc(l + 68))
   );
 
-  --electric: light-dark(hsl(49, 90%, 60%), hsl(49, 55%, 20%));
+  --electric: light-dark(hsl(49 90% 60%), hsl(49 55% 20%));
   --electric-shade: light-dark(
     hsl(from var(--electric) h s calc(l + 12)),
     hsl(from var(--electric) h s calc(l + 18))
@@ -47,7 +47,7 @@
     hsl(from var(--electric) h s calc(l + 70))
   );
 
-  --fairy: light-dark(hsl(311, 75%, 78%), hsl(311, 40%, 24%));
+  --fairy: light-dark(hsl(311 75% 78%), hsl(311 40% 24%));
   --fairy-shade: light-dark(
     hsl(from var(--fairy) h s calc(l + 12)),
     hsl(from var(--fairy) h s calc(l + 18))
@@ -57,7 +57,7 @@
     hsl(from var(--fairy) h s calc(l + 66))
   );
 
-  --fighting: light-dark(hsl(355, 75%, 58%), hsl(355, 48%, 22%));
+  --fighting: light-dark(hsl(355 75% 58%), hsl(355 48% 22%));
   --fighting-shade: light-dark(
     hsl(from var(--fighting) h s calc(l + 16)),
     hsl(from var(--fighting) h s calc(l + 18))
@@ -67,7 +67,7 @@
     hsl(from var(--fighting) h s calc(l + 66))
   );
 
-  --fire: light-dark(hsl(26, 100%, 66%), hsl(26, 62%, 22%));
+  --fire: light-dark(hsl(26 100% 66%), hsl(26 62% 22%));
   --fire-shade: light-dark(
     hsl(from var(--fire) h s calc(l + 12)),
     hsl(from var(--fire) h s calc(l + 18))
@@ -77,7 +77,7 @@
     hsl(from var(--fire) h s calc(l + 68))
   );
 
-  --flying: light-dark(hsl(218, 59%, 75%), hsl(218, 32%, 24%));
+  --flying: light-dark(hsl(218 59% 75%), hsl(218 32% 24%));
   --flying-shade: light-dark(
     hsl(from var(--flying) h s calc(l + 10)),
     hsl(from var(--flying) h s calc(l + 18))
@@ -87,7 +87,7 @@
     hsl(from var(--flying) h s calc(l + 66))
   );
 
-  --ghost: light-dark(hsl(237, 45%, 60%), hsl(237, 28%, 20%));
+  --ghost: light-dark(hsl(237 45% 60%), hsl(237 28% 20%));
   --ghost-shade: light-dark(
     hsl(from var(--ghost) h s calc(l + 17)),
     hsl(from var(--ghost) h s calc(l + 18))
@@ -97,7 +97,7 @@
     hsl(from var(--ghost) h s calc(l + 68))
   );
 
-  --grass: light-dark(hsl(115, 42%, 54%), hsl(115, 30%, 19%));
+  --grass: light-dark(hsl(115 42% 54%), hsl(115 30% 19%));
   --grass-shade: light-dark(
     hsl(from var(--grass) h s calc(l + 17)),
     hsl(from var(--grass) h s calc(l + 18))
@@ -107,7 +107,7 @@
     hsl(from var(--grass) h s calc(l + 68))
   );
 
-  --ground: light-dark(hsl(19, 65%, 58%), hsl(19, 38%, 20%));
+  --ground: light-dark(hsl(19 65% 58%), hsl(19 38% 20%));
   --ground-shade: light-dark(
     hsl(from var(--ground) h s calc(l + 12)),
     hsl(from var(--ground) h s calc(l + 18))
@@ -117,7 +117,7 @@
     hsl(from var(--ground) h s calc(l + 68))
   );
 
-  --ice: light-dark(hsl(172, 49%, 65%), hsl(172, 30%, 20%));
+  --ice: light-dark(hsl(172 49% 65%), hsl(172 30% 20%));
   --ice-shade: light-dark(
     hsl(from var(--ice) h s calc(l + 17)),
     hsl(from var(--ice) h s calc(l + 18))
@@ -127,7 +127,7 @@
     hsl(from var(--ice) h s calc(l + 68))
   );
 
-  --normal: light-dark(hsl(198, 6%, 60%), hsl(198, 7%, 22%));
+  --normal: light-dark(hsl(198 6% 60%), hsl(198 7% 22%));
   --normal-shade: light-dark(
     hsl(from var(--normal) h s calc(l + 20)),
     hsl(from var(--normal) h s calc(l + 18))
@@ -137,7 +137,7 @@
     hsl(from var(--normal) h s calc(l + 68))
   );
 
-  --poison: light-dark(hsl(289, 54%, 60%), hsl(289, 34%, 21%));
+  --poison: light-dark(hsl(289 54% 60%), hsl(289 34% 21%));
   --poison-shade: light-dark(
     hsl(from var(--poison) h s calc(l + 15)),
     hsl(from var(--poison) h s calc(l + 18))
@@ -147,7 +147,7 @@
     hsl(from var(--poison) h s calc(l + 68))
   );
 
-  --psychic: light-dark(hsl(356, 92%, 70%), hsl(356, 50%, 23%));
+  --psychic: light-dark(hsl(356 92% 70%), hsl(356 50% 23%));
   --psychic-shade: light-dark(
     hsl(from var(--psychic) h s calc(l + 15)),
     hsl(from var(--psychic) h s calc(l + 18))
@@ -157,7 +157,7 @@
     hsl(from var(--psychic) h s calc(l + 66))
   );
 
-  --rock: light-dark(hsl(44, 35%, 66%), hsl(44, 20%, 20%));
+  --rock: light-dark(hsl(44 35% 66%), hsl(44 20% 20%));
   --rock-shade: light-dark(
     hsl(from var(--rock) h s calc(l + 15)),
     hsl(from var(--rock) h s calc(l + 18))
@@ -167,7 +167,7 @@
     hsl(from var(--rock) h s calc(l + 68))
   );
 
-  --steel: light-dark(hsl(194, 31%, 47%), hsl(194, 20%, 19%));
+  --steel: light-dark(hsl(194 31% 47%), hsl(194 20% 19%));
   --steel-shade: light-dark(
     hsl(from var(--steel) h s calc(l + 15)),
     hsl(from var(--steel) h s calc(l + 18))
@@ -177,7 +177,7 @@
     hsl(from var(--steel) h s calc(l + 68))
   );
 
-  --water: light-dark(hsl(204, 66%, 63%), hsl(204, 42%, 20%));
+  --water: light-dark(hsl(204 66% 63%), hsl(204 42% 20%));
   --water-shade: light-dark(
     hsl(from var(--water) h s calc(l + 12)),
     hsl(from var(--water) h s calc(l + 18))
