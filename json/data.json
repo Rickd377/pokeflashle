@@ -10069,7 +10069,21 @@
       "avif": "../images/avif/658.avif",
       "webp": "../images/webp/658.webp",
       "png": "../images/png/658.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Ash-Greninja",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/658_f2.avif",
+          "webp": "../images/webp/658_f2.webp",
+          "png": "../images/png/658_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 659,
@@ -10168,7 +10182,7 @@
   },
   {
     "id": 666,
-    "name": "Vivillon",
+    "name": "Meadow Pattern Vivillon",
     "types": [
       "bug",
       "flying"
@@ -10178,7 +10192,93 @@
       "avif": "../images/avif/666.avif",
       "webp": "../images/webp/666.webp",
       "png": "../images/png/666.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Continental Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f2.avif",
+          "webp": "../images/webp/666_f2.webp",
+          "png": "../images/png/666_f2.png"
+        }
+      },
+      {
+        "name": "Garden Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f3.avif",
+          "webp": "../images/webp/666_f3.webp",
+          "png": "../images/png/666_f3.png"
+        }
+      },
+      {
+        "name": "Elegant Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f4.avif",
+          "webp": "../images/webp/666_f4.webp",
+          "png": "../images/png/666_f4.png"
+        }
+      },
+      {
+        "name": "Marine Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f5.avif",
+          "webp": "../images/webp/666_f5.webp",
+          "png": "../images/png/666_f5.png"
+        }
+      },
+      {
+        "name": "High Plains Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f6.avif",
+          "webp": "../images/webp/666_f6.webp",
+          "png": "../images/png/666_f6.png"
+        }
+      },
+      {
+        "name": "River Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f7.avif",
+          "webp": "../images/webp/666_f7.webp",
+          "png": "../images/png/666_f7.png"
+        }
+      },
+      {
+        "name": "Fancy Pattern Vivillon",
+        "types": [
+          "bug",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/666_f8.avif",
+          "webp": "../images/webp/666_f8.webp",
+          "png": "../images/png/666_f8.png"
+        }
+      }
+    ]
   },
   {
     "id": 667,
@@ -10196,7 +10296,7 @@
   },
   {
     "id": 668,
-    "name": "Pyroar",
+    "name": "Pyroar (male)",
     "types": [
       "fire",
       "normal"
@@ -10206,7 +10306,21 @@
       "avif": "../images/avif/668.avif",
       "webp": "../images/webp/668.webp",
       "png": "../images/png/668.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Pyroar (female)",
+        "types": [
+          "fire",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/668_f2.avif",
+          "webp": "../images/webp/668_f2.webp",
+          "png": "../images/png/668_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 669,
@@ -10232,7 +10346,20 @@
       "avif": "../images/avif/670.avif",
       "webp": "../images/webp/670.webp",
       "png": "../images/png/670.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Eternal Flower Floette",
+        "types": [
+          "fairy"
+        ],
+        "image": {
+          "avif": "../images/avif/670_f2.avif",
+          "webp": "../images/webp/670_f2.webp",
+          "png": "../images/png/670_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 671,
@@ -10302,7 +10429,7 @@
   },
   {
     "id": 676,
-    "name": "Furfrou",
+    "name": "Furfrou (Normal Form)",
     "types": [
       "normal"
     ],
@@ -10311,7 +10438,42 @@
       "avif": "../images/avif/676.avif",
       "webp": "../images/webp/676.webp",
       "png": "../images/png/676.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Furfrou (Heart Trim)",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/676_f2.avif",
+          "webp": "../images/webp/676_f2.webp",
+          "png": "../images/png/676_f2.png"
+        }
+      },
+      {
+        "name": "Furfrou (Star Trim)",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/676_f3.avif",
+          "webp": "../images/webp/676_f3.webp",
+          "png": "../images/png/676_f3.png"
+        }
+      },
+      {
+        "name": "Furfrou (Diamond Trim)",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/676_f4.avif",
+          "webp": "../images/webp/676_f4.webp",
+          "png": "../images/png/676_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 677,
@@ -10328,7 +10490,7 @@
   },
   {
     "id": 678,
-    "name": "Meowstic",
+    "name": "Meowstic (male)",
     "types": [
       "psychic"
     ],
@@ -10337,7 +10499,20 @@
       "avif": "../images/avif/678.avif",
       "webp": "../images/webp/678.webp",
       "png": "../images/png/678.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Meowstic (female)",
+        "types": [
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/678_f2.avif",
+          "webp": "../images/webp/678_f2.webp",
+          "png": "../images/png/678_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 679,
@@ -10369,7 +10544,7 @@
   },
   {
     "id": 681,
-    "name": "Aegislash",
+    "name": "Aegislash (Shield Forme)",
     "types": [
       "steel",
       "ghost"
@@ -10379,7 +10554,21 @@
       "avif": "../images/avif/681.avif",
       "webp": "../images/webp/681.webp",
       "png": "../images/png/681.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Aegislash (Blade Forme)",
+        "types": [
+          "steel",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/681_f2.avif",
+          "webp": "../images/webp/681_f2.webp",
+          "png": "../images/png/681_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 682,
@@ -10706,7 +10895,21 @@
       "avif": "../images/avif/705.avif",
       "webp": "../images/webp/705.webp",
       "png": "../images/png/705.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Sliggoo",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/705_f2.avif",
+          "webp": "../images/webp/705_f2.webp",
+          "png": "../images/png/705_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 706,
@@ -10719,7 +10922,21 @@
       "avif": "../images/avif/706.avif",
       "webp": "../images/webp/706.webp",
       "png": "../images/png/706.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Goodra",
+        "types": [
+          "steel",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/706_f2.avif",
+          "webp": "../images/webp/706_f2.webp",
+          "png": "../images/png/706_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 707,
@@ -10765,7 +10982,7 @@
   },
   {
     "id": 710,
-    "name": "Pumpkaboo",
+    "name": "Medium Pumpkaboo",
     "types": [
       "ghost",
       "grass"
@@ -10775,7 +10992,45 @@
       "avif": "../images/avif/710.avif",
       "webp": "../images/webp/710.webp",
       "png": "../images/png/710.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Small Pumpkaboo",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/710_f2.avif",
+          "webp": "../images/webp/710_f2.webp",
+          "png": "../images/png/710_f2.png"
+        }
+      },
+      {
+        "name": "Large Pumpkaboo",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/710_f3.avif",
+          "webp": "../images/webp/710_f3.webp",
+          "png": "../images/png/710_f3.png"
+        }
+      },
+      {
+        "name": "Jumbo Pumpkaboo",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/710_f4.avif",
+          "webp": "../images/webp/710_f4.webp",
+          "png": "../images/png/710_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 711,
@@ -10789,7 +11044,45 @@
       "avif": "../images/avif/711.avif",
       "webp": "../images/webp/711.webp",
       "png": "../images/png/711.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Small Gourgeist",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/711_f2.avif",
+          "webp": "../images/webp/711_f2.webp",
+          "png": "../images/png/711_f2.png"
+        }
+      },
+      {
+        "name": "Large Gourgeist",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/711_f3.avif",
+          "webp": "../images/webp/711_f3.webp",
+          "png": "../images/png/711_f3.png"
+        }
+      },
+      {
+        "name": "Jumbo Gourgeist",
+        "types": [
+          "ghost",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/711_f4.avif",
+          "webp": "../images/webp/711_f4.webp",
+          "png": "../images/png/711_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 712,
@@ -10815,7 +11108,21 @@
       "avif": "../images/avif/713.avif",
       "webp": "../images/webp/713.webp",
       "png": "../images/png/713.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Avalugg",
+        "types": [
+          "ice",
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/713_f2.avif",
+          "webp": "../images/webp/713_f2.webp",
+          "png": "../images/png/713_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 714,
@@ -10874,17 +11181,43 @@
   },
   {
     "id": 718,
-    "name": "Zygarde",
+    "name": "Zygarde (10% Forme)",
     "types": [
       "dragon",
       "ground"
     ],
     "generation": 6,
     "image": {
-      "avif": "../images/avif/718.avif",
-      "webp": "../images/webp/718.webp",
-      "png": "../images/png/718.png"
-    }
+      "avif": "../images/avif/718_f2.avif",
+      "webp": "../images/webp/718_f2.webp",
+      "png": "../images/png/718_f2.png"
+    },
+    "forms": [
+      {
+        "name": "Zygarde (50% Forme)",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "image": {
+          "avif": "../images/avif/718.avif",
+          "webp": "../images/webp/718.webp",
+          "png": "../images/png/718.png"
+        }
+      },
+      {
+        "name": "Zygarde (Complete Forme)",
+        "types": [
+          "dragon",
+          "ground"
+        ],
+        "image": {
+          "avif": "../images/avif/718_f3.avif",
+          "webp": "../images/webp/718_f3.webp",
+          "png": "../images/png/718_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 719,
@@ -10902,7 +11235,7 @@
   },
   {
     "id": 720,
-    "name": "Hoopa",
+    "name": "Hoopa Confined",
     "types": [
       "psychic",
       "ghost"
@@ -10912,7 +11245,21 @@
       "avif": "../images/avif/720.avif",
       "webp": "../images/webp/720.webp",
       "png": "../images/png/720.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hoopa Unbound",
+        "types": [
+          "psychic",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/720_f2.avif",
+          "webp": "../images/webp/720_f2.webp",
+          "png": "../images/png/720_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 721,
