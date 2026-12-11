@@ -102,6 +102,15 @@ body {
 
 .generation {
   right: var(--card-padding);
+  display: flex;
+  align-items: stretch;
+  gap: .5rem;
+
+  .divider {
+    width: 1px;
+    margin-block: 4px;
+    background: currentColor;
+  }
 }
 
 .bg-svg {

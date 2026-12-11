@@ -57,14 +57,14 @@
     hsl(from var(--fairy) h s calc(l + 66))
   );
 
-  --fighting: light-dark(hsl(355 75% 58%), hsl(355 48% 22%));
+  --fighting: light-dark(hsl(355 75% 58%), hsl(6 54% 20%));
   --fighting-shade: light-dark(
     hsl(from var(--fighting) h s calc(l + 16)),
     hsl(from var(--fighting) h s calc(l + 18))
   );
   --fighting-text: light-dark(
     hsl(from var(--fighting) h s calc(l - 35)),
-    hsl(from var(--fighting) h s calc(l + 66))
+    hsl(from var(--fighting) h s calc(l + 68))
   );
 
   --fire: light-dark(hsl(26 100% 66%), hsl(26 62% 22%));
@@ -147,14 +147,14 @@
     hsl(from var(--poison) h s calc(l + 68))
   );
 
-  --psychic: light-dark(hsl(356 92% 70%), hsl(356 50% 23%));
+  --psychic: light-dark(hsl(356 92% 70%), hsl(335 46% 26%));
   --psychic-shade: light-dark(
     hsl(from var(--psychic) h s calc(l + 15)),
     hsl(from var(--psychic) h s calc(l + 18))
   );
   --psychic-text: light-dark(
     hsl(from var(--psychic) h s calc(l - 50)),
-    hsl(from var(--psychic) h s calc(l + 66))
+    hsl(from var(--psychic) h s calc(l + 64))
   );
 
   --rock: light-dark(hsl(44 35% 66%), hsl(44 20% 20%));
