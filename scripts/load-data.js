@@ -129,7 +129,7 @@ function createSlide({ variant, index, hasControls, isHidden, typesByName }) {
       </div>
 
       <header>
-        <h2>${variant.title}</h2>
+        <h2 title="${variant.title}">${variant.title}</h2>
         <div class="types">${typeBadges}</div>
       </header>
     </div>

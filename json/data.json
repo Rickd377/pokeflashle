@@ -1319,7 +1319,21 @@
       "avif": "../images/avif/79.avif",
       "webp": "../images/webp/79.webp",
       "png": "../images/png/79.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Slowpoke",
+        "types": [
+          "water",
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/079_f2.avif",
+          "webp": "../images/webp/079_f2.webp",
+          "png": "../images/png/079_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 80,
@@ -1333,7 +1347,21 @@
       "avif": "../images/avif/80.avif",
       "webp": "../images/webp/80.webp",
       "png": "../images/png/80.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Slowbro",
+        "types": [
+          "poison",
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/080_f3.avif",
+          "webp": "../images/webp/080_f3.webp",
+          "png": "../images/png/080_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 81,
@@ -1375,7 +1403,20 @@
       "avif": "../images/avif/83.avif",
       "webp": "../images/webp/83.webp",
       "png": "../images/png/83.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Farfetch'd",
+        "types": [
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/083_f2.avif",
+          "webp": "../images/webp/083_f2.webp",
+          "png": "../images/png/083_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 84,
@@ -1443,7 +1484,21 @@
       "avif": "../images/avif/88.avif",
       "webp": "../images/webp/88.webp",
       "png": "../images/png/88.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Grimer",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/088_f2.avif",
+          "webp": "../images/webp/088_f2.webp",
+          "png": "../images/png/088_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 89,
@@ -1456,7 +1511,21 @@
       "avif": "../images/avif/89.avif",
       "webp": "../images/webp/89.webp",
       "png": "../images/png/89.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Muk",
+        "types": [
+          "poison",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/089_f2.avif",
+          "webp": "../images/webp/089_f2.webp",
+          "png": "../images/png/089_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 90,
@@ -1604,7 +1673,21 @@
       "avif": "../images/avif/100.avif",
       "webp": "../images/webp/100.webp",
       "png": "../images/png/100.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Voltorb",
+        "types": [
+          "electric",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/100_f2.avif",
+          "webp": "../images/webp/100_f2.webp",
+          "png": "../images/png/100_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 101,
@@ -1617,7 +1700,21 @@
       "avif": "../images/avif/101.avif",
       "webp": "../images/webp/101.webp",
       "png": "../images/png/101.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Electrode",
+        "types": [
+          "electric",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/101_f2.avif",
+          "webp": "../images/webp/101_f2.webp",
+          "png": "../images/png/101_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 102,
@@ -1645,7 +1742,21 @@
       "avif": "../images/avif/103.avif",
       "webp": "../images/webp/103.webp",
       "png": "../images/png/103.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Exeggutor",
+        "types": [
+          "grass",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/103_f2.avif",
+          "webp": "../images/webp/103_f2.webp",
+          "png": "../images/png/103_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 104,
@@ -1671,7 +1782,21 @@
       "avif": "../images/avif/105.avif",
       "webp": "../images/webp/105.webp",
       "png": "../images/png/105.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Alolan Marowak",
+        "types": [
+          "fire",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/105_f2.avif",
+          "webp": "../images/webp/105_f2.webp",
+          "png": "../images/png/105_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 106,
@@ -1736,7 +1861,21 @@
       "avif": "../images/avif/110.avif",
       "webp": "../images/webp/110.webp",
       "png": "../images/png/110.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Weezing",
+        "types": [
+          "poison",
+          "fairy"
+        ],
+        "image": {
+          "avif": "../images/avif/110_f2.avif",
+          "webp": "../images/webp/110_f2.webp",
+          "png": "../images/png/110_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 111,
@@ -1896,7 +2035,21 @@
       "avif": "../images/avif/122.avif",
       "webp": "../images/webp/122.webp",
       "png": "../images/png/122.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Mr. Mime",
+        "types": [
+          "ice",
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/122_f2.avif",
+          "webp": "../images/webp/122_f2.webp",
+          "png": "../images/png/122_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 123,
@@ -1976,7 +2129,44 @@
       "avif": "../images/avif/128.avif",
       "webp": "../images/webp/128.webp",
       "png": "../images/png/128.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Paldean Tauros (Combat Breed)",
+        "types": [
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/128_f2.avif",
+          "webp": "../images/webp/128_f2.webp",
+          "png": "../images/png/128_f2.png"
+        }
+      },
+      {
+        "name": "Paldean Tauros (Blaze Breed)",
+        "types": [
+          "fighting",
+          "fire"
+        ],
+        "image": {
+          "avif": "../images/avif/128_f3.avif",
+          "webp": "../images/webp/128_f3.webp",
+          "png": "../images/png/128_f3.png"
+        }
+      },
+      {
+        "name": "Paldean Tauros (Aqua Breed)",
+        "types": [
+          "fighting",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/128_f4.avif",
+          "webp": "../images/webp/128_f4.webp",
+          "png": "../images/png/128_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 129,
@@ -2192,7 +2382,21 @@
       "avif": "../images/avif/144.avif",
       "webp": "../images/webp/144.webp",
       "png": "../images/png/144.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Articuno",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/144_f2.avif",
+          "webp": "../images/webp/144_f2.webp",
+          "png": "../images/png/144_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 145,
@@ -2206,7 +2410,21 @@
       "avif": "../images/avif/145.avif",
       "webp": "../images/webp/145.webp",
       "png": "../images/png/145.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Zapdos",
+        "types": [
+          "fighting",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/145_f2.avif",
+          "webp": "../images/webp/145_f2.webp",
+          "png": "../images/png/145_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 146,
@@ -2220,7 +2438,21 @@
       "avif": "../images/avif/146.avif",
       "webp": "../images/webp/146.webp",
       "png": "../images/png/146.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Moltres",
+        "types": [
+          "dark",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/146_f2.avif",
+          "webp": "../images/webp/146_f2.webp",
+          "png": "../images/png/146_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 147,
