@@ -5790,7 +5790,7 @@
   },
   {
     "id": 386,
-    "name": "Deoxys Normal Forme",
+    "name": "Deoxys (Normal Forme)",
     "types": [
       "psychic"
     ],
@@ -5802,7 +5802,7 @@
     },
     "forms": [
       {
-        "name": "Deoxys Attack Forme",
+        "name": "Deoxys (Attack Forme)",
         "types": [
           "psychic"
         ],
@@ -5813,7 +5813,7 @@
         }
       },
       {
-        "name": "Deoxys Defense Forme",
+        "name": "Deoxys (Defense Forme)",
         "types": [
           "psychic"
         ],
@@ -5824,7 +5824,7 @@
         }
       },
       {
-        "name": "Deoxys Speed Forme",
+        "name": "Deoxys (Speed Forme)",
         "types": [
           "psychic"
         ],
@@ -6175,7 +6175,7 @@
   },
   {
     "id": 412,
-    "name": "Burmy Plant Cloak",
+    "name": "Burmy (Plant Cloak)",
     "types": [
       "bug"
     ],
@@ -6187,7 +6187,7 @@
     },
     "forms": [
       {
-        "name": "Burmy Sandy Cloak",
+        "name": "Burmy (Sandy Cloak)",
         "types": [
           "bug"
         ],
@@ -6198,7 +6198,7 @@
         }
       },
       {
-        "name": "Burmy Trash Cloak",
+        "name": "Burmy (Trash Cloak)",
         "types": [
           "bug"
         ],
@@ -6212,7 +6212,7 @@
   },
   {
     "id": 413,
-    "name": "Wormadam",
+    "name": "Wormadam (Plant Cloak)",
     "types": [
       "bug",
       "grass"
@@ -6225,7 +6225,7 @@
     },
     "forms": [
       {
-        "name": "Wormadam Sandy Cloak",
+        "name": "Wormadam (Sandy Cloak)",
         "types": [
           "bug",
           "ground"
@@ -6237,7 +6237,7 @@
         }
       },
       {
-        "name": "Wormadam Trash Cloak",
+        "name": "Wormadam (Trash Cloak)",
         "types": [
           "bug",
           "steel"
@@ -6346,7 +6346,7 @@
   },
   {
     "id": 421,
-    "name": "Cherrim Overcast Form",
+    "name": "Cherrim (Overcast Form)",
     "types": [
       "grass"
     ],
@@ -6358,7 +6358,7 @@
     },
     "forms": [
       {
-        "name": "Cherrim Sunshine Form",
+        "name": "Cherrim (Sunshine Form)",
         "types": [
           "grass"
         ],
@@ -7300,7 +7300,7 @@
     },
     "forms": [
       {
-        "name": "Dialga Origin Forme",
+        "name": "Dialga (Origin Forme)",
         "types": [
           "steel",
           "dragon"
@@ -7328,7 +7328,7 @@
     },
     "forms": [
       {
-        "name": "Palkia Origin Forme",
+        "name": "Palkia (Origin Forme)",
         "types": [
           "water",
           "dragon"
@@ -7370,7 +7370,7 @@
   },
   {
     "id": 487,
-    "name": "Giratina Altered Forme",
+    "name": "Giratina (Altered Forme)",
     "types": [
       "ghost",
       "dragon"
@@ -7383,7 +7383,7 @@
     },
     "forms": [
       {
-        "name": "Giratina Origin Forme",
+        "name": "Giratina (Origin Forme)",
         "types": [
           "ghost",
           "dragon"
@@ -7450,7 +7450,7 @@
   },
   {
     "id": 492,
-    "name": "Shaymin Land Forme",
+    "name": "Shaymin (Land Forme)",
     "types": [
       "grass"
     ],
@@ -7462,7 +7462,7 @@
     },
     "forms": [
       {
-        "name": "Shaymin Sky Forme",
+        "name": "Shaymin (Sky Forme)",
         "types": [
           "grass",
           "flying"
@@ -7619,7 +7619,21 @@
       "avif": "../images/avif/503.avif",
       "webp": "../images/webp/503.webp",
       "png": "../images/png/503.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Samurott",
+        "types": [
+          "water",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/503_f2.avif",
+          "webp": "../images/webp/503_f2.webp",
+          "png": "../images/png/503_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 504,
@@ -7846,7 +7860,7 @@
   },
   {
     "id": 521,
-    "name": "Unfezant",
+    "name": "Unfezant (male)",
     "types": [
       "normal",
       "flying"
@@ -7856,7 +7870,21 @@
       "avif": "../images/avif/521.avif",
       "webp": "../images/webp/521.webp",
       "png": "../images/png/521.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Unfezant (female)",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/521_f2.avif",
+          "webp": "../images/webp/521_f2.webp",
+          "png": "../images/png/521_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 522,
@@ -8233,11 +8261,25 @@
       "avif": "../images/avif/549.avif",
       "webp": "../images/webp/549.webp",
       "png": "../images/png/549.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Lilligant",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/549_f2.avif",
+          "webp": "../images/webp/549_f2.webp",
+          "png": "../images/png/549_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 550,
-    "name": "Basculin",
+    "name": "Basculin (Red-Striped Form)",
     "types": [
       "water"
     ],
@@ -8246,7 +8288,31 @@
       "avif": "../images/avif/550.avif",
       "webp": "../images/webp/550.webp",
       "png": "../images/png/550.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Basculin (Blue-Striped Form)",
+        "types": [
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/550_f2.avif",
+          "webp": "../images/webp/550_f2.webp",
+          "png": "../images/png/550_f2.png"
+        }
+      },
+      {
+        "name": "Basculin (White-Striped Form)",
+        "types": [
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/550_f3.avif",
+          "webp": "../images/webp/550_f3.webp",
+          "png": "../images/png/550_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 551,
@@ -8301,11 +8367,24 @@
       "avif": "../images/avif/554.avif",
       "webp": "../images/webp/554.webp",
       "png": "../images/png/554.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Darumaka",
+        "types": [
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/554_f2.avif",
+          "webp": "../images/webp/554_f2.webp",
+          "png": "../images/png/554_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 555,
-    "name": "Darmanitan",
+    "name": "Darmanitan (Standard Mode)",
     "types": [
       "fire"
     ],
@@ -8314,7 +8393,20 @@
       "avif": "../images/avif/555.avif",
       "webp": "../images/webp/555.webp",
       "png": "../images/png/555.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Darmanitan (Standard Mode)",
+        "types": [
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/555_f2.avif",
+          "webp": "../images/webp/555_f2.webp",
+          "png": "../images/png/555_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 556,
@@ -8410,7 +8502,21 @@
       "avif": "../images/avif/562.avif",
       "webp": "../images/webp/562.webp",
       "png": "../images/png/562.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Yamask",
+        "types": [
+          "ground",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/562_f2.avif",
+          "webp": "../images/webp/562_f2.webp",
+          "png": "../images/png/562_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 563,
@@ -8518,7 +8624,21 @@
       "avif": "../images/avif/570.avif",
       "webp": "../images/webp/570.webp",
       "png": "../images/png/570.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Zorua",
+        "types": [
+          "normal",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/570_f2.avif",
+          "webp": "../images/webp/570_f2.webp",
+          "png": "../images/png/570_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 571,
@@ -8531,7 +8651,21 @@
       "avif": "../images/avif/571.avif",
       "webp": "../images/webp/571.webp",
       "png": "../images/png/571.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Zoroark",
+        "types": [
+          "normal",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/571_f2.avif",
+          "webp": "../images/webp/571_f2.webp",
+          "png": "../images/png/571_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 572,
@@ -8706,7 +8840,7 @@
   },
   {
     "id": 585,
-    "name": "Deerling",
+    "name": "Deerling (Spring Form)",
     "types": [
       "normal",
       "grass"
@@ -8716,11 +8850,49 @@
       "avif": "../images/avif/585.avif",
       "webp": "../images/webp/585.webp",
       "png": "../images/png/585.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Deerling (Summer Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/585_f2.avif",
+          "webp": "../images/webp/585_f2.webp",
+          "png": "../images/png/585_f2.png"
+        }
+      },
+      {
+        "name": "Deerling (Autumn Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/585_f3.avif",
+          "webp": "../images/webp/585_f3.webp",
+          "png": "../images/png/585_f3.png"
+        }
+      },
+      {
+        "name": "Deerling (Winter Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/585_f4.avif",
+          "webp": "../images/webp/585_f4.webp",
+          "png": "../images/png/585_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 586,
-    "name": "Sawsbuck",
+    "name": "Sawsbuck (Spring Form)",
     "types": [
       "normal",
       "grass"
@@ -8730,7 +8902,45 @@
       "avif": "../images/avif/586.avif",
       "webp": "../images/webp/586.webp",
       "png": "../images/png/586.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Sawsbuck (Summer Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/586_f2.avif",
+          "webp": "../images/webp/586_f2.webp",
+          "png": "../images/png/586_f2.png"
+        }
+      },
+      {
+        "name": "Sawsbuck (Autumn Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/586_f3.avif",
+          "webp": "../images/webp/586_f3.webp",
+          "png": "../images/png/586_f3.png"
+        }
+      },
+      {
+        "name": "Sawsbuck (Winter Form)",
+        "types": [
+          "normal",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/586_f4.avif",
+          "webp": "../images/webp/586_f4.webp",
+          "png": "../images/png/586_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 587,
@@ -8803,7 +9013,7 @@
   },
   {
     "id": 592,
-    "name": "Frillish",
+    "name": "Frillish (male)",
     "types": [
       "water",
       "ghost"
@@ -8813,11 +9023,25 @@
       "avif": "../images/avif/592.avif",
       "webp": "../images/webp/592.webp",
       "png": "../images/png/592.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Frillish (female)",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/592_f2.avif",
+          "webp": "../images/webp/592_f2.webp",
+          "png": "../images/png/592_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 593,
-    "name": "Jellicent",
+    "name": "Jellicent (male)",
     "types": [
       "water",
       "ghost"
@@ -8827,7 +9051,21 @@
       "avif": "../images/avif/593.avif",
       "webp": "../images/webp/593.webp",
       "png": "../images/png/593.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Jellicent (female)",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/593_f2.avif",
+          "webp": "../images/webp/593_f2.webp",
+          "png": "../images/png/593_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 594,
@@ -9160,7 +9398,21 @@
       "avif": "../images/avif/618.avif",
       "webp": "../images/webp/618.webp",
       "png": "../images/png/618.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Stunfisk",
+        "types": [
+          "ground",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/618_f2.avif",
+          "webp": "../images/webp/618_f2.webp",
+          "png": "../images/png/618_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 619,
@@ -9296,7 +9548,21 @@
       "avif": "../images/avif/628.avif",
       "webp": "../images/webp/628.webp",
       "png": "../images/png/628.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Braviary",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/628_f2.avif",
+          "webp": "../images/webp/628_f2.webp",
+          "png": "../images/png/628_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 629,
@@ -9467,7 +9733,7 @@
   },
   {
     "id": 641,
-    "name": "Tornadus",
+    "name": "Tornadus (Incarnate Forme)",
     "types": [
       "flying"
     ],
@@ -9476,11 +9742,24 @@
       "avif": "../images/avif/641.avif",
       "webp": "../images/webp/641.webp",
       "png": "../images/png/641.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Tornadus (Therian Forme)",
+        "types": [
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/641_f2.avif",
+          "webp": "../images/webp/641_f2.webp",
+          "png": "../images/png/641_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 642,
-    "name": "Thundurus",
+    "name": "Thundurus (Incarnate Forme)",
     "types": [
       "electric",
       "flying"
@@ -9490,7 +9769,21 @@
       "avif": "../images/avif/642.avif",
       "webp": "../images/webp/642.webp",
       "png": "../images/png/642.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Thundurus (Therian Forme)",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/642_f2.avif",
+          "webp": "../images/webp/642_f2.webp",
+          "png": "../images/png/642_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 643,
@@ -9522,7 +9815,7 @@
   },
   {
     "id": 645,
-    "name": "Landorus",
+    "name": "Landorus (Incarnate Forme)",
     "types": [
       "ground",
       "flying"
@@ -9532,7 +9825,21 @@
       "avif": "../images/avif/645.avif",
       "webp": "../images/webp/645.webp",
       "png": "../images/png/645.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Landorus (Therian Forme)",
+        "types": [
+          "ground",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/645_f2.avif",
+          "webp": "../images/webp/645_f2.webp",
+          "png": "../images/png/645_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 646,
@@ -9546,11 +9853,37 @@
       "avif": "../images/avif/646.avif",
       "webp": "../images/webp/646.webp",
       "png": "../images/png/646.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "White Kyurem",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/646_f2.avif",
+          "webp": "../images/webp/646_f2.webp",
+          "png": "../images/png/646_f2.png"
+        }
+      },
+      {
+        "name": "Black Kyurem",
+        "types": [
+          "dragon",
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/646_f3.avif",
+          "webp": "../images/webp/646_f3.webp",
+          "png": "../images/png/646_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 647,
-    "name": "Keldeo",
+    "name": "Keldeo (Ordinary Form)",
     "types": [
       "water",
       "fighting"
@@ -9560,11 +9893,25 @@
       "avif": "../images/avif/647.avif",
       "webp": "../images/webp/647.webp",
       "png": "../images/png/647.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Keldeo (Resolute Form)",
+        "types": [
+          "water",
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/647_f2.avif",
+          "webp": "../images/webp/647_f2.webp",
+          "png": "../images/png/647_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 648,
-    "name": "Meloetta",
+    "name": "Meloetta (Aria Forme)",
     "types": [
       "normal",
       "psychic"
@@ -9574,7 +9921,21 @@
       "avif": "../images/avif/648.avif",
       "webp": "../images/webp/648.webp",
       "png": "../images/png/648.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Meloetta (Pirouette Forme)",
+        "types": [
+          "normal",
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/648_f2.avif",
+          "webp": "../images/webp/648_f2.webp",
+          "png": "../images/png/648_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 649,
