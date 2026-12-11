@@ -4110,7 +4110,21 @@
       "avif": "../images/avif/263.avif",
       "webp": "../images/webp/263.webp",
       "png": "../images/png/263.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Zigzagoon",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/263_f2.avif",
+          "webp": "../images/webp/263_f2.webp",
+          "png": "../images/png/263_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 264,
@@ -4123,7 +4137,21 @@
       "avif": "../images/avif/264.avif",
       "webp": "../images/webp/264.webp",
       "png": "../images/png/264.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Galarian Linoone",
+        "types": [
+          "dark",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/264_f2.avif",
+          "webp": "../images/webp/264_f2.webp",
+          "png": "../images/png/264_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 265,
@@ -5762,7 +5790,7 @@
   },
   {
     "id": 386,
-    "name": "Deoxys",
+    "name": "Deoxys Normal Forme",
     "types": [
       "psychic"
     ],
@@ -5771,7 +5799,42 @@
       "avif": "../images/avif/386.avif",
       "webp": "../images/webp/386.webp",
       "png": "../images/png/386.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Deoxys Attack Forme",
+        "types": [
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/386_f2.avif",
+          "webp": "../images/webp/386_f2.webp",
+          "png": "../images/png/386_f2.png"
+        }
+      },
+      {
+        "name": "Deoxys Defense Forme",
+        "types": [
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/386_f3.avif",
+          "webp": "../images/webp/386_f3.webp",
+          "png": "../images/png/386_f3.png"
+        }
+      },
+      {
+        "name": "Deoxys Speed Forme",
+        "types": [
+          "psychic"
+        ],
+        "image": {
+          "avif": "../images/avif/386_f4.avif",
+          "webp": "../images/webp/386_f4.webp",
+          "png": "../images/png/386_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 387,
