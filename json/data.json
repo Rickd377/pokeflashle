@@ -6175,7 +6175,7 @@
   },
   {
     "id": 412,
-    "name": "Burmy",
+    "name": "Burmy Plant Cloak",
     "types": [
       "bug"
     ],
@@ -6184,7 +6184,31 @@
       "avif": "../images/avif/412.avif",
       "webp": "../images/webp/412.webp",
       "png": "../images/png/412.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Burmy Sandy Cloak",
+        "types": [
+          "bug"
+        ],
+        "image": {
+          "avif": "../images/avif/412_f2.avif",
+          "webp": "../images/webp/412_f2.webp",
+          "png": "../images/png/412_f2.png"
+        }
+      },
+      {
+        "name": "Burmy Trash Cloak",
+        "types": [
+          "bug"
+        ],
+        "image": {
+          "avif": "../images/avif/412_f3.avif",
+          "webp": "../images/webp/412_f3.webp",
+          "png": "../images/png/412_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 413,
@@ -6198,7 +6222,33 @@
       "avif": "../images/avif/413.avif",
       "webp": "../images/webp/413.webp",
       "png": "../images/png/413.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Wormadam Sandy Cloak",
+        "types": [
+          "bug",
+          "ground"
+        ],
+        "image": {
+          "avif": "../images/avif/413_f2.avif",
+          "webp": "../images/webp/413_f2.webp",
+          "png": "../images/png/413_f2.png"
+        }
+      },
+      {
+        "name": "Wormadam Trash Cloak",
+        "types": [
+          "bug",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/413_f3.avif",
+          "webp": "../images/webp/413_f3.webp",
+          "png": "../images/png/413_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 414,
@@ -6296,7 +6346,7 @@
   },
   {
     "id": 421,
-    "name": "Cherrim",
+    "name": "Cherrim Overcast Form",
     "types": [
       "grass"
     ],
@@ -6305,11 +6355,24 @@
       "avif": "../images/avif/421.avif",
       "webp": "../images/webp/421.webp",
       "png": "../images/png/421.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Cherrim Sunshine Form",
+        "types": [
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/421_f2.avif",
+          "webp": "../images/webp/421_f2.webp",
+          "png": "../images/png/421_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 422,
-    "name": "Shellos",
+    "name": "West Sea Shellos",
     "types": [
       "water"
     ],
@@ -6318,11 +6381,24 @@
       "avif": "../images/avif/422.avif",
       "webp": "../images/webp/422.webp",
       "png": "../images/png/422.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "East Sea Shellos",
+        "types": [
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/422_f2.avif",
+          "webp": "../images/webp/422_f2.webp",
+          "png": "../images/png/422_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 423,
-    "name": "Gastrodon",
+    "name": "West Sea Gastrodon",
     "types": [
       "water",
       "ground"
@@ -6332,7 +6408,21 @@
       "avif": "../images/avif/423.avif",
       "webp": "../images/webp/423.webp",
       "png": "../images/png/423.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "East Sea Gastrodon",
+        "types": [
+          "water",
+          "ground"
+        ],
+        "image": {
+          "avif": "../images/avif/423_f2.avif",
+          "webp": "../images/webp/423_f2.webp",
+          "png": "../images/png/423_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 424,
@@ -7092,7 +7182,69 @@
       "avif": "../images/avif/479.avif",
       "webp": "../images/webp/479.webp",
       "png": "../images/png/479.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Heat Rotom",
+        "types": [
+          "electric",
+          "fire"
+        ],
+        "image": {
+          "avif": "../images/avif/479_f2.avif",
+          "webp": "../images/webp/479_f2.webp",
+          "png": "../images/png/479_f2.png"
+        }
+      },
+      {
+        "name": "Wash Rotom",
+        "types": [
+          "electric",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/479_f3.avif",
+          "webp": "../images/webp/479_f3.webp",
+          "png": "../images/png/479_f3.png"
+        }
+      },
+      {
+        "name": "Frost Rotom",
+        "types": [
+          "electric",
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/479_f4.avif",
+          "webp": "../images/webp/479_f4.webp",
+          "png": "../images/png/479_f4.png"
+        }
+      },
+      {
+        "name": "Fan Rotom",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/479_f5.avif",
+          "webp": "../images/webp/479_f5.webp",
+          "png": "../images/png/479_f5.png"
+        }
+      },
+      {
+        "name": "Mow Rotom",
+        "types": [
+          "electric",
+          "grass"
+        ],
+        "image": {
+          "avif": "../images/avif/479_f6.avif",
+          "webp": "../images/webp/479_f6.webp",
+          "png": "../images/png/479_f6.png"
+        }
+      }
+    ]
   },
   {
     "id": 480,
@@ -7148,7 +7300,7 @@
     },
     "forms": [
       {
-        "name": "Origin Forme Dialga",
+        "name": "Dialga Origin Forme",
         "types": [
           "steel",
           "dragon"
@@ -7173,7 +7325,21 @@
       "avif": "../images/avif/484.avif",
       "webp": "../images/webp/484.webp",
       "png": "../images/png/484.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Palkia Origin Forme",
+        "types": [
+          "water",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/484_f2.avif",
+          "webp": "../images/webp/484_f2.webp",
+          "png": "../images/png/484_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 485,
@@ -7204,7 +7370,7 @@
   },
   {
     "id": 487,
-    "name": "Giratina",
+    "name": "Giratina Altered Forme",
     "types": [
       "ghost",
       "dragon"
@@ -7214,7 +7380,21 @@
       "avif": "../images/avif/487.avif",
       "webp": "../images/webp/487.webp",
       "png": "../images/png/487.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Giratina Origin Forme",
+        "types": [
+          "ghost",
+          "dragon"
+        ],
+        "image": {
+          "avif": "../images/avif/487_f2.avif",
+          "webp": "../images/webp/487_f2.webp",
+          "png": "../images/png/487_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 488,
@@ -7270,7 +7450,7 @@
   },
   {
     "id": 492,
-    "name": "Shaymin",
+    "name": "Shaymin Land Forme",
     "types": [
       "grass"
     ],
@@ -7279,7 +7459,21 @@
       "avif": "../images/avif/492.avif",
       "webp": "../images/webp/492.webp",
       "png": "../images/png/492.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Shaymin Sky Forme",
+        "types": [
+          "grass",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/492_f2.avif",
+          "webp": "../images/webp/492_f2.webp",
+          "png": "../images/png/492_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 493,

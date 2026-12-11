@@ -116,12 +116,12 @@ function createSlide({ variant, index, generation, hasControls, isHidden, typesB
   return `
     <div class="carousel-slide" ${isHidden ? "hidden" : ""}>
       <div class="image ${variant.types[0]}">
+      <div class="generation">
+        <span>Gen ${generation}</span>
+        <div class="divider"></div>
+        <span>${GENERATION_NAMES[generation]}<span>
+      </div>
         <span class="index">#${index}</span>
-        <div class="generation">
-          <span>Gen ${generation}</span>
-          <div class="divider"></div>
-          <span>${GENERATION_NAMES[generation]}<span>
-        </div>
         ${BACKGROUND_SVG}
         ${createPicture(variant.image, {
           className: "pokemon",
