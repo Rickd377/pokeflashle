@@ -1,4 +1,8 @@
 const container = document.querySelector("#pokedex");
+const searchInput = document.querySelector("#pokemonSearch");
+
+let allPokemon = [];
+let allTypes = new Map();
 
 const GENERATION_NAMES = {
   1: "Kanto",
@@ -119,7 +123,7 @@ function createSlide({ variant, index, generation, hasControls, isHidden, typesB
       <div class="generation">
         <span>Gen ${generation}</span>
         <div class="divider"></div>
-        <span>${GENERATION_NAMES[generation]}<span>
+        <span>${GENERATION_NAMES[generation]}</span>
       </div>
         <span class="index">#${index}</span>
         ${BACKGROUND_SVG}
@@ -141,7 +145,7 @@ function createSlide({ variant, index, generation, hasControls, isHidden, typesB
   `;
 }
 
-function createCard(pokemon, typesByName) {
+function createCard(pokemon, typesByName, activeSlide = 0) {
   const index = String(pokemon.id).padStart(4, "0");
   const variants = getVariants(pokemon);
   const hasControls = variants.length > 1;
@@ -153,7 +157,7 @@ function createCard(pokemon, typesByName) {
         index,
         generation: pokemon.generation,
         hasControls,
-        isHidden: i !== 0,
+        isHidden: i !== activeSlide,
         typesByName,
       })
     )
@@ -183,17 +187,51 @@ container.addEventListener("click", (event) => {
   showSlide(slides, (current + step + slides.length) % slides.length);
 });
 
+function filterPokemon(list, query) {
+  const text = query.trim().toLowerCase().replace(/^#/, "");
+  const isNumber = /^\d+$/.test(text);
+  const idText = isNumber ? String(Number(text)) : "";
+  
+  return list.flatMap((pokemon) => {
+    if (!text) return [{ pokemon, slide: 0 }];
+    if (isNumber && String(pokemon.id).includes(idText)) return [{ pokemon, slide: 0 }];
+
+    const slide = getVariants(pokemon).findIndex((variant) =>
+        variant.title.toLowerCase().includes(text)
+    );
+
+    return slide === -1 ? [] : [{ pokemon, slide }];
+  });
+}
+
+function render(results) {
+  if (results.length === 0) {
+    container.innerHTML = `<p>No Pokémon found.</p>`;
+    return;
+  }
+
+  container.innerHTML = `
+    <div class="cards">
+      ${results
+        .map(({ pokemon, slide }) => createCard(pokemon, allTypes, slide))
+        .join("")}
+    </div>
+  `;
+}
+
+searchInput.addEventListener("input", () => {
+  if (!allPokemon.length) return;
+  render(filterPokemon(allPokemon, searchInput.value));
+});
+
 async function init() {
   try {
     const { pokemon, typesByName } = await loadData();
-
-    container.innerHTML = `
-      <div class="cards">
-        ${pokemon.map((p) => createCard(p, typesByName)).join("")}
-      </div>
-    `;
+    allPokemon = pokemon;
+    allTypes = typesByName;
+    render(filterPokemon(allPokemon, ""));
   } catch (error) {
-    container.innerHTML = "<p>Could not load the Pokémon.</p>";
+    container.innerHTML = `<p>Could not load the Pokémon.</p>`;
     console.error(error);
   }
 }
