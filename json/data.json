@@ -14222,7 +14222,7 @@
   },
   {
     "id": 916,
-    "name": "Oinkologne",
+    "name": "Oinkologne (male)",
     "types": [
       "normal"
     ],
@@ -14231,7 +14231,20 @@
       "avif": "../images/avif/916.avif",
       "webp": "../images/webp/916.webp",
       "png": "../images/png/916.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Oinkologne (female)",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/916_f2.avif",
+          "webp": "../images/webp/916_f2.webp",
+          "png": "../images/png/916_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 917,
@@ -14342,7 +14355,7 @@
   },
   {
     "id": 925,
-    "name": "Maushold",
+    "name": "Maushold (Family of Four)",
     "types": [
       "normal"
     ],
@@ -14351,7 +14364,20 @@
       "avif": "../images/avif/925.avif",
       "webp": "../images/webp/925.webp",
       "png": "../images/png/925.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Maushold (Family of Three)",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/925_f2.avif",
+          "webp": "../images/webp/925_f2.webp",
+          "png": "../images/png/925_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 926,
@@ -14423,7 +14449,7 @@
   },
   {
     "id": 931,
-    "name": "Squawkabilly",
+    "name": "Green Plumage Squawkabilly",
     "types": [
       "normal",
       "flying"
@@ -14433,7 +14459,45 @@
       "avif": "../images/avif/931.avif",
       "webp": "../images/webp/931.webp",
       "png": "../images/png/931.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Blue Plumage Squawkabilly",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/931_f2.avif",
+          "webp": "../images/webp/931_f2.webp",
+          "png": "../images/png/931_f2.png"
+        }
+      },
+      {
+        "name": "Yellow Plumage Squawkabilly",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/931_f3.avif",
+          "webp": "../images/webp/931_f3.webp",
+          "png": "../images/png/931_f3.png"
+        }
+      },
+      {
+        "name": "White Plumage Squawkabilly",
+        "types": [
+          "normal",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/931_f4.avif",
+          "webp": "../images/webp/931_f4.webp",
+          "png": "../images/png/931_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 932,
@@ -14869,7 +14933,7 @@
   },
   {
     "id": 964,
-    "name": "Palafin",
+    "name": "Zero Form Palafin",
     "types": [
       "water"
     ],
@@ -14878,7 +14942,20 @@
       "avif": "../images/avif/964.avif",
       "webp": "../images/webp/964.webp",
       "png": "../images/png/964.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hero Form Palafin",
+        "types": [
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/964_f2.avif",
+          "webp": "../images/webp/964_f2.webp",
+          "png": "../images/png/964_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 965,
@@ -15058,7 +15135,7 @@
   },
   {
     "id": 978,
-    "name": "Tatsugiri",
+    "name": "Curly Form Tatsugiri",
     "types": [
       "dragon",
       "water"
@@ -15068,7 +15145,33 @@
       "avif": "../images/avif/978.avif",
       "webp": "../images/webp/978.webp",
       "png": "../images/png/978.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Droopy Form Tatsugiri",
+        "types": [
+          "dragon",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/978_f2.avif",
+          "webp": "../images/webp/978_f2.webp",
+          "png": "../images/png/978_f2.png"
+        }
+      },
+      {
+        "name": "Stretchy Form Tatsugiri",
+        "types": [
+          "dragon",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/978_f3.avif",
+          "webp": "../images/webp/978_f3.webp",
+          "png": "../images/png/978_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 979,
@@ -15114,7 +15217,7 @@
   },
   {
     "id": 982,
-    "name": "Dudunsparce",
+    "name": "Two-Segment Form Dudunsparce",
     "types": [
       "normal"
     ],
@@ -15123,7 +15226,20 @@
       "avif": "../images/avif/982.avif",
       "webp": "../images/webp/982.webp",
       "png": "../images/png/982.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Three-Segment Form Dudunsparce",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/982_f2.avif",
+          "webp": "../images/webp/982_f2.webp",
+          "png": "../images/png/982_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 983,
@@ -15351,7 +15467,7 @@
   },
   {
     "id": 999,
-    "name": "Gimmighoul",
+    "name": "Chest Form Gimmighoul",
     "types": [
       "ghost"
     ],
@@ -15360,7 +15476,20 @@
       "avif": "../images/avif/999.avif",
       "webp": "../images/webp/999.webp",
       "png": "../images/png/999.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Roaming Form Gimmighoul",
+        "types": [
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/999_f2.avif",
+          "webp": "../images/webp/999_f2.webp",
+          "png": "../images/png/999_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 1000,
@@ -15532,7 +15661,7 @@
   },
   {
     "id": 1012,
-    "name": "Poltchageist",
+    "name": "Counterfeit Form Poltchageist",
     "types": [
       "grass",
       "ghost"
@@ -15542,11 +15671,25 @@
       "avif": "../images/avif/1012.avif",
       "webp": "../images/webp/1012.webp",
       "png": "../images/png/1012.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Artisan Form Poltchageist",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/1012_f2.avif",
+          "webp": "../images/webp/1012_f2.webp",
+          "png": "../images/png/1012_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 1013,
-    "name": "Sinistcha",
+    "name": "Unremarkable Form Sinistcha",
     "types": [
       "grass",
       "ghost"
@@ -15556,7 +15699,21 @@
       "avif": "../images/avif/1013.avif",
       "webp": "../images/webp/1013.webp",
       "png": "../images/png/1013.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Masterpiece Form Sinistcha",
+        "types": [
+          "grass",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/1013_f2.avif",
+          "webp": "../images/webp/1013_f2.webp",
+          "png": "../images/png/1013_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 1014,
@@ -15602,7 +15759,7 @@
   },
   {
     "id": 1017,
-    "name": "Ogerpon",
+    "name": "Teal Mask Ogerpon",
     "types": [
       "grass"
     ],
@@ -15611,7 +15768,45 @@
       "avif": "../images/avif/1017.avif",
       "webp": "../images/webp/1017.webp",
       "png": "../images/png/1017.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Wellspring Mask Oregpon",
+        "types": [
+          "grass",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/1017_f2.avif",
+          "webp": "../images/webp/1017_f2.webp",
+          "png": "../images/png/1017_f2.png"
+        }
+      },
+      {
+        "name": "Hearthflame Mask Oregpon",
+        "types": [
+          "grass",
+          "fire"
+        ],
+        "image": {
+          "avif": "../images/avif/1017_f3.avif",
+          "webp": "../images/webp/1017_f3.webp",
+          "png": "../images/png/1017_f3.png"
+        }
+      },
+      {
+        "name": "Cornerstone Mask Oregpon",
+        "types": [
+          "grass",
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/1017_f4.avif",
+          "webp": "../images/webp/1017_f4.webp",
+          "png": "../images/png/1017_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 1018,
@@ -15699,7 +15894,7 @@
   },
   {
     "id": 1024,
-    "name": "Terapagos",
+    "name": "Normal Form Terapagos",
     "types": [
       "normal"
     ],
@@ -15708,7 +15903,31 @@
       "avif": "../images/avif/1024.avif",
       "webp": "../images/webp/1024.webp",
       "png": "../images/png/1024.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Terastal Form Terapagos",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/1024_f2.avif",
+          "webp": "../images/webp/1024_f2.webp",
+          "png": "../images/png/1024_f2.png"
+        }
+      },
+      {
+        "name": "Stellar Form Terapagos",
+        "types": [
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/1024_f3.avif",
+          "webp": "../images/webp/1024_f3.webp",
+          "png": "../images/png/1024_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 1025,
