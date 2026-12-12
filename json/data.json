@@ -11315,7 +11315,21 @@
       "avif": "../images/avif/724.avif",
       "webp": "../images/webp/724.webp",
       "png": "../images/png/724.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hisuian Decidueye",
+        "types": [
+          "grass",
+          "fighting"
+        ],
+        "image": {
+          "avif": "../images/avif/724_f2.avif",
+          "webp": "../images/webp/724_f2.webp",
+          "png": "../images/png/724_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 725,
@@ -11535,7 +11549,7 @@
   },
   {
     "id": 741,
-    "name": "Oricorio",
+    "name": "Baile Style Oricorio",
     "types": [
       "fire",
       "flying"
@@ -11545,7 +11559,45 @@
       "avif": "../images/avif/741.avif",
       "webp": "../images/webp/741.webp",
       "png": "../images/png/741.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Pom-Pom Style Oricorio",
+        "types": [
+          "electric",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/741_f2.avif",
+          "webp": "../images/webp/741_f2.webp",
+          "png": "../images/png/741_f2.png"
+        }
+      },
+      {
+        "name": "Pa'u Style Oricorio",
+        "types": [
+          "psychic",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/741_f3.avif",
+          "webp": "../images/webp/741_f3.webp",
+          "png": "../images/png/741_f3.png"
+        }
+      },
+      {
+        "name": "Sensu Style Oricorio",
+        "types": [
+          "ghost",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/741_f4.avif",
+          "webp": "../images/webp/741_f4.webp",
+          "png": "../images/png/741_f4.png"
+        }
+      }
+    ]
   },
   {
     "id": 742,
@@ -11590,7 +11642,7 @@
   },
   {
     "id": 745,
-    "name": "Lycanroc",
+    "name": "Midday Form Lycanroc",
     "types": [
       "rock"
     ],
@@ -11599,11 +11651,35 @@
       "avif": "../images/avif/745.avif",
       "webp": "../images/webp/745.webp",
       "png": "../images/png/745.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Midnight Form Lycanroc",
+        "types": [
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/745_f2.avif",
+          "webp": "../images/webp/745_f2.webp",
+          "png": "../images/png/745_f2.png"
+        }
+      },
+      {
+        "name": "Dusk Form Lycanroc",
+        "types": [
+          "rock"
+        ],
+        "image": {
+          "avif": "../images/avif/745_f3.avif",
+          "webp": "../images/webp/745_f3.webp",
+          "png": "../images/png/745_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 746,
-    "name": "Wishiwashi",
+    "name": "Wishiwashi (Solo Form)",
     "types": [
       "water"
     ],
@@ -11612,7 +11688,20 @@
       "avif": "../images/avif/746.avif",
       "webp": "../images/webp/746.webp",
       "png": "../images/png/746.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Wishiwashi (School Form)",
+        "types": [
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/746_f2.avif",
+          "webp": "../images/webp/746_f2.webp",
+          "png": "../images/png/746_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 747,
@@ -11982,7 +12071,7 @@
   },
   {
     "id": 774,
-    "name": "Minior",
+    "name": "Meteor Form Minior",
     "types": [
       "rock",
       "flying"
@@ -11992,7 +12081,21 @@
       "avif": "../images/avif/774.avif",
       "webp": "../images/webp/774.webp",
       "png": "../images/png/774.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Red Core Minior",
+        "types": [
+          "rock",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/774_f2.avif",
+          "webp": "../images/webp/774_f2.webp",
+          "png": "../images/png/774_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 775,
@@ -12350,7 +12453,33 @@
       "avif": "../images/avif/800.avif",
       "webp": "../images/webp/800.webp",
       "png": "../images/png/800.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Dusk Mane Necrozma",
+        "types": [
+          "psychic",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/800_f2.avif",
+          "webp": "../images/webp/800_f2.webp",
+          "png": "../images/png/800_f2.png"
+        }
+      },
+      {
+        "name": "Dawn Wings Necrozma",
+        "types": [
+          "psychic",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/800_f3.avif",
+          "webp": "../images/webp/800_f3.webp",
+          "png": "../images/png/800_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 801,
@@ -12364,7 +12493,21 @@
       "avif": "../images/avif/801.avif",
       "webp": "../images/webp/801.webp",
       "png": "../images/png/801.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Original Color Magearna",
+        "types": [
+          "steel",
+          "fairy"
+        ],
+        "image": {
+          "avif": "../images/avif/801_f2.avif",
+          "webp": "../images/webp/801_f2.webp",
+          "png": "../images/png/801_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 802,
