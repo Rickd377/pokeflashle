@@ -13137,7 +13137,7 @@
   },
   {
     "id": 849,
-    "name": "Toxtricity",
+    "name": "Low Key Form Toxtricity",
     "types": [
       "electric",
       "poison"
@@ -13147,7 +13147,21 @@
       "avif": "../images/avif/849.avif",
       "webp": "../images/webp/849.webp",
       "png": "../images/png/849.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Amped Form Toxtricity",
+        "types": [
+          "electric",
+          "poison"
+        ],
+        "image": {
+          "avif": "../images/avif/849_f2.avif",
+          "webp": "../images/webp/849_f2.webp",
+          "png": "../images/png/849_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 850,
@@ -13205,7 +13219,7 @@
   },
   {
     "id": 854,
-    "name": "Sinistea",
+    "name": "Phony Form Sinistea",
     "types": [
       "ghost"
     ],
@@ -13214,11 +13228,24 @@
       "avif": "../images/avif/854.avif",
       "webp": "../images/webp/854.webp",
       "png": "../images/png/854.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Antique Form Sinistea",
+        "types": [
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/854_f2.avif",
+          "webp": "../images/webp/854_f2.webp",
+          "png": "../images/png/854_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 855,
-    "name": "Polteageist",
+    "name": "Phony Form Polteageist",
     "types": [
       "ghost"
     ],
@@ -13227,7 +13254,20 @@
       "avif": "../images/avif/855.avif",
       "webp": "../images/webp/855.webp",
       "png": "../images/png/855.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Antique Form Polteageist",
+        "types": [
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/855_f2.avif",
+          "webp": "../images/webp/855_f2.webp",
+          "png": "../images/png/855_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 856,
@@ -13500,7 +13540,7 @@
   },
   {
     "id": 876,
-    "name": "Indeedee",
+    "name": "Indeedee (male)",
     "types": [
       "psychic",
       "normal"
@@ -13510,11 +13550,25 @@
       "avif": "../images/avif/876.avif",
       "webp": "../images/webp/876.webp",
       "png": "../images/png/876.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Indeedee (female)",
+        "types": [
+          "psychic",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/876_f2.avif",
+          "webp": "../images/webp/876_f2.webp",
+          "png": "../images/png/876_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 877,
-    "name": "Morpeko",
+    "name": "Full Belly Mode Morpeko",
     "types": [
       "electric",
       "dark"
@@ -13524,7 +13578,21 @@
       "avif": "../images/avif/877.avif",
       "webp": "../images/webp/877.webp",
       "png": "../images/png/877.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Hangry Mode Morpeko",
+        "types": [
+          "electric",
+          "dark"
+        ],
+        "image": {
+          "avif": "../images/avif/877_f2.avif",
+          "webp": "../images/webp/877_f2.webp",
+          "png": "../images/png/877_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 878,
@@ -13675,7 +13743,21 @@
       "avif": "../images/avif/888.avif",
       "webp": "../images/webp/888.webp",
       "png": "../images/png/888.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Crowned Sword Zacian",
+        "types": [
+          "fairy",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/888_f2.avif",
+          "webp": "../images/webp/888_f2.webp",
+          "png": "../images/png/888_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 889,
@@ -13688,7 +13770,21 @@
       "avif": "../images/avif/889.avif",
       "webp": "../images/webp/889.webp",
       "png": "../images/png/889.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Crowned Shield Zamazenta",
+        "types": [
+          "fighting",
+          "steel"
+        ],
+        "image": {
+          "avif": "../images/avif/889_f2.avif",
+          "webp": "../images/webp/889_f2.webp",
+          "png": "../images/png/889_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 890,
@@ -13719,7 +13815,7 @@
   },
   {
     "id": 892,
-    "name": "Urshifu",
+    "name": "Urshifu (Single Strike Style)",
     "types": [
       "fighting",
       "dark"
@@ -13729,7 +13825,21 @@
       "avif": "../images/avif/892.avif",
       "webp": "../images/webp/892.webp",
       "png": "../images/png/892.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Urshifu (Rapid Strike Style)",
+        "types": [
+          "fighting",
+          "water"
+        ],
+        "image": {
+          "avif": "../images/avif/892_f2.avif",
+          "webp": "../images/webp/892_f2.webp",
+          "png": "../images/png/892_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 893,
@@ -13809,7 +13919,33 @@
       "avif": "../images/avif/898.avif",
       "webp": "../images/webp/898.webp",
       "png": "../images/png/898.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Ice Rider Calyrex",
+        "types": [
+          "psychic",
+          "ice"
+        ],
+        "image": {
+          "avif": "../images/avif/898_f2.avif",
+          "webp": "../images/webp/898_f2.webp",
+          "png": "../images/png/898_f2.png"
+        }
+      },
+      {
+        "name": "Shadow Rider Calyrex",
+        "types": [
+          "psychic",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/898_f3.avif",
+          "webp": "../images/webp/898_f3.webp",
+          "png": "../images/png/898_f3.png"
+        }
+      }
+    ]
   },
   {
     "id": 899,
@@ -13851,11 +13987,25 @@
       "avif": "../images/avif/901.avif",
       "webp": "../images/webp/901.webp",
       "png": "../images/png/901.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Bloodmoon Ursaluna",
+        "types": [
+          "ground",
+          "normal"
+        ],
+        "image": {
+          "avif": "../images/avif/901_f2.avif",
+          "webp": "../images/webp/901_f2.webp",
+          "png": "../images/png/901_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 902,
-    "name": "Basculegion",
+    "name": "Basculegion (male)",
     "types": [
       "water",
       "ghost"
@@ -13865,7 +14015,21 @@
       "avif": "../images/avif/902.avif",
       "webp": "../images/webp/902.webp",
       "png": "../images/png/902.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Basculegion (female)",
+        "types": [
+          "water",
+          "ghost"
+        ],
+        "image": {
+          "avif": "../images/avif/902_f2.avif",
+          "webp": "../images/webp/902_f2.webp",
+          "png": "../images/png/902_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 903,
@@ -13897,7 +14061,7 @@
   },
   {
     "id": 905,
-    "name": "Enamorus",
+    "name": "Enamorus (Incarnate Forme)",
     "types": [
       "fairy",
       "flying"
@@ -13907,7 +14071,21 @@
       "avif": "../images/avif/905.avif",
       "webp": "../images/webp/905.webp",
       "png": "../images/png/905.png"
-    }
+    },
+    "forms": [
+      {
+        "name": "Enamorus (Therian Forme)",
+        "types": [
+          "fairy",
+          "flying"
+        ],
+        "image": {
+          "avif": "../images/avif/905_f2.avif",
+          "webp": "../images/webp/905_f2.webp",
+          "png": "../images/png/905_f2.png"
+        }
+      }
+    ]
   },
   {
     "id": 906,
