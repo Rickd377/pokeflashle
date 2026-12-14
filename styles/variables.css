@@ -192,5 +192,5 @@
   --inner-radius: .5rem;
   --card-padding: 1rem;
   --outer-radius: calc(var(--inner-radius) + var(--card-padding));
-  --page-padding: 4rem;
+  --page-padding: 4%;
 }

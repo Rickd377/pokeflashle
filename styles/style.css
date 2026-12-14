@@ -131,7 +131,7 @@ main {
 
   option {
     padding: .5rem .75rem;
-    font-weight: 300;
+    font-weight: 200;
     cursor: pointer;
     border-radius: var(--_inner-radius);
     line-height: 1.4;
