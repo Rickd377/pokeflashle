@@ -1,8 +1,22 @@
 const container = document.querySelector("#pokedex");
 const searchInput = document.querySelector("#pokemonSearch");
+const showMoreBtn = document.querySelector("#showMoreBtn");
+const showingLabel = document.querySelector("#showingCount");
+const searchResultLabel = document.querySelector("#searchResultLabel");
+const sortSelect = document.querySelector("#sortFilter");
 
 let allPokemon = [];
 let allTypes = new Map();
+let currentResults = [];
+let visibleCount = 0;
+let PAGE_SIZE = 30;
+
+const SORTERS = {
+  "number-asc": (a, b) => a.pokemon.id - b.pokemon.id,
+  "number-desc": (a, b) => b.pokemon.id - a.pokemon.id,
+  "name-asc": (a, b) => a.pokemon.name.localeCompare(b.pokemon.name),
+  "name-desc": (a, b) => b.pokemon.name.localeCompare(a.pokemon.name),
+};
 
 const GENERATION_NAMES = {
   1: "Kanto",
@@ -57,6 +71,17 @@ async function loadData() {
     typesByName: new Map(types.map((type) => [type.name, type])),
   };
 }
+
+function refresh() {
+  if (!allPokemon.length) return;
+
+  const results = filterPokemon(allPokemon, searchInput.value);
+  results.sort(SORTERS[sortSelect.value]);
+  render(results);
+}
+
+searchInput.addEventListener("input", refresh);
+sortSelect.addEventListener("change", refresh);
 
 function getVariants(pokemon) {
   const defaultVariant = {
@@ -130,8 +155,8 @@ function createSlide({ variant, index, generation, hasControls, isHidden, typesB
         ${createPicture(variant.image, {
           className: "pokemon",
           alt: variant.title,
-          width: 250,
-          height: 250,
+          width: 225,
+          height: 225,
           lazy: true,
         })}
         ${hasControls ? createCarouselControls() : ""}
@@ -204,20 +229,49 @@ function filterPokemon(list, query) {
   });
 }
 
+function createCards(results) {
+  return results
+    .map(({ pokemon, slide }) => createCard(pokemon, allTypes, slide))
+    .join("");
+}
+
 function render(results) {
+  currentResults = results;
+  visibleCount = Math.min(PAGE_SIZE, results.length);
+
   if (results.length === 0) {
     container.innerHTML = `<p>No Pokémon found.</p>`;
-    return;
+  } else {
+    container.innerHTML = `
+      <div class="cards">
+        ${createCards(results.slice(0, visibleCount))}
+      </div>
+    `;
   }
 
-  container.innerHTML = `
-    <div class="cards">
-      ${results
-        .map(({ pokemon, slide }) => createCard(pokemon, allTypes, slide))
-        .join("")}
-    </div>
-  `;
+  updateFooter();
 }
+
+function updateFooter() {
+  const query = searchInput.value.trim();
+  const total = currentResults.length;
+
+  showingCount.hidden = total === 0;
+  showingCount.textContent = `Showing ${visibleCount.toLocaleString("en-US")} of ${total.toLocaleString("en-US")} Pokémon`;
+
+  searchResultLabel.hidden = !query;
+  searchResultLabel.textContent = `${total.toLocaleString("en-US")} ${total === 1 ? "result" : "results"} for “${query}”`;
+
+  showMoreBtn.hidden = visibleCount >= total;
+}
+
+showMoreBtn.addEventListener("click", () => {
+  const next = currentResults.slice(visibleCount, visibleCount + PAGE_SIZE);
+
+  container.querySelector(".cards").insertAdjacentHTML("beforeend", createCards(next));
+  visibleCount += next.length;
+  updateFooter();
+});
 
 searchInput.addEventListener("input", () => {
   if (!allPokemon.length) return;
@@ -229,7 +283,7 @@ async function init() {
     const { pokemon, typesByName } = await loadData();
     allPokemon = pokemon;
     allTypes = typesByName;
-    render(filterPokemon(allPokemon, ""));
+    refresh();
   } catch (error) {
     container.innerHTML = `<p>Could not load the Pokémon.</p>`;
     console.error(error);

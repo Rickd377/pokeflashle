@@ -1,7 +1,9 @@
 :root {
   --white: hsl(0 0% 100%);
   --text: light-dark(hsl(217 17% 15%), hsl(218 44% 96%));
+  --label-text: light-dark(hsl(215 21% 27%), hsl(215 21% 73%));
   --card-background: light-dark(hsl(200 23% 96%), hsl(217 23% 15%));
+  --card-hover: light-dark(hsl(200 23% 96%), hsl(217 23% 19%));
   --card-border-color: light-dark(hsl(0 0% 100%), hsl(215 18% 25%));
   --background: light-dark(hsl(200 23% 95%), hsl(220 23% 10%));
   --box-shadow: hsl(202 30% 23% / .2);
@@ -190,4 +192,5 @@
   --inner-radius: .5rem;
   --card-padding: 1rem;
   --outer-radius: calc(var(--inner-radius) + var(--card-padding));
+  --page-padding: 4rem;
 }

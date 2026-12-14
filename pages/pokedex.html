@@ -12,12 +12,49 @@
   <title>Document</title>
 </head>
 <body>
-  <div class="input-wrapper">
-    <label for="pokemonSearch">Search for a Pokémon</label>
-    <input type="search" name="pokemon" id="pokemonSearch" placeholder="Search by name or Pokédex number" autocomplete="off">
-  </div>
+  <header>
 
-  <main id="pokedex" class="pokedex"></main>
+  </header>
+
+  <main>
+    <div class="hero"></div>
+    <div class="input-wrapper">
+      <label for="pokemonSearch">Search for a Pokémon</label>
+      <input type="search" name="pokemon" id="pokemonSearch" placeholder="Search by name or Pokédex number" autocomplete="off">
+    </div>
+
+    <div class="pokemon-wrapper">
+      <aside class="type-filter">sdafadf</aside>
+      <div class="sub-wrapper">
+        <header class="dex-header">
+          <div class="wrapper">
+            <h2>All Pokémon</h2>
+            <span class="search-label" id="searchResultLabel"></span>
+          </div>
+          <div class="wrapper">
+            <label class="search-label" for="sortFilter">Sort by:</label>
+            <select class="sort-filter" name="sort" id="sortFilter">
+              <option value="number-asc">Number ⋅ low to high</option>
+              <option value="number-desc">Number ⋅ high to low</option>
+              <option value="name-asc">Name ⋅ A to Z</option>
+              <option value="name-desc">Name ⋅ Z to A</option>
+            </select>
+          </div>
+        </header>
+        <section id="pokedex" class="pokedex"></section>
+        <footer class="dex-footer">
+          <span class="search-label" id="showingCount"></span>
+          <button type="button" id="showMoreBtn" class="show-more-btn" hidden>
+            Load more Pokémon
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+              <path d="M205.66,149.66l-72,72a8,8,0,0,1-11.32,0l-72-72a8,8,0,0,1,11.32-11.32L120,196.69V40a8,8,0,0,1,16,0V196.69l58.34-58.35a8,8,0,0,1,11.32,11.32Z"></path>
+            </svg>
+          </button>
+        </footer>
+      </div>
+    </div>
+  </main>
+
   <script src="../scripts/load-data.js"></script>
 </body>
 </html>

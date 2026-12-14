@@ -36,13 +36,136 @@ body {
 .steel    { --col1: var(--steel); --col2: var(--steel-shade); --col-text: var(--steel-text); }
 .water    { --col1: var(--water); --col2: var(--water-shade); --col-text: var(--water-text); }
 
+main {
+  margin-inline: var(--page-padding);
+}
+
+[hidden] {
+  display: none;
+}
+
+.pokemon-wrapper {
+  display: flex;
+
+  .sub-wrapper {
+    flex: 1;
+    display: grid;
+    gap: 1.5rem;
+  }
+}
+
+.dex-header,
+.dex-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  .wrapper {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+
+    &:last-of-type {
+      gap: 1rem;
+    }
+  }
+
+  h2 {
+    font-size: 1.6em;
+  }
+
+  .show-more-btn {
+    font: inherit;
+    background: var(--card-background);
+    border: 2px solid var(--card-border-color);
+    border-radius: 1rem;
+    padding: .75rem 2rem;
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    gap: .25rem;
+    line-height: 1.3;
+  }
+}
+
+.sort-filter {
+  appearance: base-select;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  line-height: 1;
+
+  &:hover {
+    background: none;
+  }
+
+  &::picker(select) {
+    --_outer-radius: 12px;
+    --_padding: 8px;
+    --_inner-radius: calc(var(--_outer-radius) - var(--_padding));
+
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block;
+    appearance: base-select;
+    border: none;
+    margin-top: 1rem;
+    background: var(--card-background);
+    border: 1px solid var(--card-border-color);
+    border-radius: var(--_outer-radius);
+    padding: var(--_padding);
+    min-width: 12rem;
+  }
+
+  &:open {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    
+    &::picker-icon {
+      rotate: .5turn;
+    }
+  }
+
+  option {
+    padding: .5rem .75rem;
+    font-weight: 300;
+    cursor: pointer;
+    border-radius: var(--_inner-radius);
+    line-height: 1.4;
+    transition: background .15s ease;
+
+    &:checked {
+      background: var(--card-hover);
+      font-weight: 400;
+    }
+
+    &:hover {
+      background: var(--card-hover);
+    }
+    
+    &::checkmark {
+      order: 1;
+      margin-inline-start: auto;
+    }
+  }
+}
+
+.search-label {
+  color: var(--label-text);
+  font-weight: 300;
+  font-size: .9rem;
+}
+
 .pokedex {
-  margin: 1rem;
+  width: 100%;
 }
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
   gap: 24px;
 }
 
@@ -52,6 +175,10 @@ body {
   overflow: hidden;
   border-radius: var(--outer-radius);
   box-shadow: 0 6px 16px -5px var(--box-shadow);
+
+  @media (prefers-color-scheme: dark) {
+    box-shadow: none;
+  }
 
   picture {
     display: grid;
