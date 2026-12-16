@@ -15771,7 +15771,7 @@
     },
     "forms": [
       {
-        "name": "Wellspring Mask Oregpon",
+        "name": "Wellspring Mask Ogerpon",
         "types": [
           "grass",
           "water"
@@ -15783,7 +15783,7 @@
         }
       },
       {
-        "name": "Hearthflame Mask Oregpon",
+        "name": "Hearthflame Mask Ogerpon",
         "types": [
           "grass",
           "fire"
@@ -15795,7 +15795,7 @@
         }
       },
       {
-        "name": "Cornerstone Mask Oregpon",
+        "name": "Cornerstone Mask Ogerpon",
         "types": [
           "grass",
           "rock"
