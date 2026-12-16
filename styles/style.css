@@ -40,7 +40,7 @@ main {
   margin-inline: var(--page-padding);
 }
 
-[hidden] {
+#showingCount[hidden] {
   display: none;
 }
 
@@ -57,16 +57,19 @@ main {
 .dex-header,
 .dex-footer {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
   width: 100%;
 
   .wrapper {
     display: flex;
-    align-items: center;
-    gap: 2.5rem;
+
+    &:first-of-type {
+      flex-direction: column;
+    }
 
     &:last-of-type {
+      padding-top: .5rem;
+      align-items: center;
       gap: 1rem;
     }
   }
@@ -89,7 +92,7 @@ main {
   }
 }
 
-.sort-filter {
+select.sort-filter {
   appearance: base-select;
   display: flex;
   justify-content: space-between;
@@ -108,7 +111,6 @@ main {
     --_padding: 8px;
     --_inner-radius: calc(var(--_outer-radius) - var(--_padding));
 
-    position-area: block-end span-inline-start;
     position-try-fallbacks: flip-block;
     appearance: base-select;
     border: none;
@@ -118,6 +120,10 @@ main {
     border-radius: var(--_outer-radius);
     padding: var(--_padding);
     min-width: 12rem;
+
+    @media (min-width: 768px) {
+      position-area: block-end span-inline-start;
+    }
   }
 
   &:open {
@@ -157,6 +163,7 @@ main {
   color: var(--label-text);
   font-weight: 300;
   font-size: .9rem;
+  pointer-events: none;
 }
 
 .pokedex {
@@ -165,7 +172,7 @@ main {
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(325px, 1fr));
   gap: 24px;
 }
 

@@ -255,12 +255,14 @@ function render(results) {
 function updateFooter() {
   const query = searchInput.value.trim();
   const total = currentResults.length;
+  const format = (n) => n.toLocaleString("en-US");
 
   showingCount.hidden = total === 0;
-  showingCount.textContent = `Showing ${visibleCount.toLocaleString("en-US")} of ${total.toLocaleString("en-US")} Pokémon`;
+  showingCount.textContent = `Showing ${format(visibleCount)} of ${format(total)} Pokémon`;
 
-  searchResultLabel.hidden = !query;
-  searchResultLabel.textContent = `${total.toLocaleString("en-US")} ${total === 1 ? "result" : "results"} for “${query}”`;
+  searchResultLabel.textContent = query
+    ? `${format(total)} ${total === 1 ? "result" : "results"} for “${query}”`
+    : `${format(total)} Pokémon`;
 
   showMoreBtn.hidden = visibleCount >= total;
 }
